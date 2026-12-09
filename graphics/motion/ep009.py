@@ -24,7 +24,8 @@ _IMG = os.path.join(ROOT, "illustrations", "ep009", "img")
 S.ILL_DIR = _IMG
 S.END_NOTE = "Sources in the description"
 MAX_SHOT = 5.0
-OUTSIDE = {"t4_airport_gate", "t6_georgia_house_night", "a9_billion_tower", "d2_farmland_bank", "d6_truck_yard_empty",
+OUTSIDE = {"x04_old_hills_distillery", "x14_silos_dusk", "x20_vineyard_barn", "x24_border_trucks",
+           "x30_padlocked_gate", "x34_courthouse_columns_night", "t4_airport_gate", "t6_georgia_house_night", "a9_billion_tower", "d2_farmland_bank", "d6_truck_yard_empty",
            "g1_courthouse_tn", "g9_manhattan_court", "k7_old_farm_field"}
 # light sources per image (x, y in the 1920x1080 frame, radius, mode): every light flickers (owner rule)
 LIGHTS = {  # image pixels (2048x1152): the lamp / the brightest light pool of each still
@@ -77,24 +78,84 @@ def _off(fn, off, z=1.0, cx=0.5, cy=0.5):
     return g
 
 
+# Owner rule (10 Dec 2026): a shot lasts at most 5 s AND the next shot must be a graphically different picture,
+# never the same scene again with a zoom. Every beat longer than 5 s gets its own new illustration(s), in order:
+# (scene the beat must be, [(image, camera move, kicker, statement), ...]).
+ALTS = [
+    ("barrel_card", [("x01_sealed_barrel_dust", "in", "PER PROSECUTORS", None)]),
+    ("episode_map", [("x02_three_objects_table", "right", "IN THE NEXT FEW MINUTES", None)]),
+    ("illus", [("x03_city_window_dusk", "left", "JUNE 2016 · SINGAPORE", None)]),
+    ("illus", [("x04_old_hills_distillery", "right", "THE STORY, AS TOLD", None)]),
+    ("explainer_v", [("x05_distillery_brick_wall", "in", "2016", "Honoured as its first master distiller.")]),
+    ("explainer_v", [("x06_office_night_calendar", "in", "THE THIRD QUARTER", "No clear plan.")]),
+    ("count_up", [("x07_chalk_arrow", "up", "THE GOAL · PER PROSECUTORS", "A 100% increase.")]),
+    ("doubling_stairs", [("x08_barrel_pyramid", "up", None, "Doubling, every single year.")]),
+    ("dossier", [("x09_finance_office", "in", "THE FINANCE CHIEF", "Told them it was wrong.")]),
+    ("streak_dots", [("x10_stamp_ledger", "in", "PER PROSECUTORS", None)]),
+    ("loan_loop", [("x11_pawn_counter", "left", None, "A loan, not a sale.")]),
+    ("ledger_compare", [("x12_two_ledgers", "in", "2023 · TOLD TO INVESTORS", "About $77 million.")]),
+    ("ledger_compare", [("x13_red_ink_ledger", "in", "2024 · PER THE INDICTMENT", "$35M in sales. Investors told $81M+.")]),
+    ("illus", [("x14_silos_dusk", "right", None, "Owned by its own borrowers.")]),
+    ("credit_line", [("x15_vault_door", "in", "END OF 2023", "Credit line: more than $100M.")]),
+    ("illus", [("x16_rack_tags", "left", None, "Lent against barrels.")]),
+    ("rack_outline", [("x17_clipboard_racks", "in", "PER THE INDICTMENT", "Only a fraction were ever bought.")]),
+    ("quote_v", [("x18_loading_dock", "right", None, "The distributor never came close.")]),
+    ("illus", [("x19_sealed_envelope", "in", "END OF 2023 · TO THE LENDER", None)]),
+    ("illus", [("x20_vineyard_barn", "right", None, "A new cognac business.")]),
+    ("paper_note", [("x21_letters_table", "in", "PER PROSECUTORS", "The Weavers' personal debts.")]),
+    ("silhouettes", [("x22_empty_suite", "in", None, "A company that did not exist.")]),
+    ("clock_card", [("x23_study_armchair", "left", "A WEALTHY INVESTOR", "Asked for $20 million.")]),
+    ("illus", [("x24_border_trucks", "right", None, "It has to move fast.")]),
+    ("money_flow", [("x25_new_checkbook", "in", "A NEW ACCOUNT", "The head of finance, cut off.")]),
+    ("money_flow", [("x26_cash_stacks", "in", None, "$7.5 million."),
+                    ("x27_lender_desk", "left", "SHOWN TO THE LENDER", None)]),
+    ("illus", [("x28_legal_stack", "in", None, "Three loans. About $108 million.")]),
+    ("explainer_v", [("x29_press_mics", "in", "SHE SAYS PUBLICLY", "$20 million of barrels.")]),
+    ("explainer_v", [("x30_padlocked_gate", "in", "A RECEIVER", "To protect the people owed money.")]),
+    ("code_names", [("x31_signature_line", "in", "WHAT THE WEAVERS SAY", "Hidden bills. A forged signature.")]),
+    ("stamp_timeline", [("x32_judge_bench", "in", None, "He agrees to cooperate.")]),
+    ("statement_v", [("x33_box_on_desk", "left", None, None)]),
+    ("counts_board", [("x34_courthouse_columns_night", "up", "MANHATTAN FEDERAL COURT", "Six counts each.")]),
+    ("record_board", [("x35_archive_boxes", "right", "THE SEC CASE", "A second case."),
+                      ("x36_empty_boardroom", "in", None, "Money back. Bans on running companies.")]),
+    ("illus", [("x37_laptop_glow", "in", "ONLINE", "One claim, over and over.")]),
+    ("fact_split", [("x38_bottling_line", "right", None, "Common in whiskey. And legal.")]),
+    ("timeline", [("x39_three_ledgers", "in", None, "Sold. Borrowed. Told.")]),
+    ("chain_bars", [("x40_long_empty_aisle", "in", None, "From investors and lenders.")]),
+    ("count_up", [("x41_kitchen_statements", "in", "PER THE SEC", "Many small, everyday investors.")]),
+    ("statement_v", [("x42_torn_certificate", "in", None, None)]),
+    ("statement_v", [("x43_law_office_door", "in", "AS OF 9 DECEMBER 2026", None)]),
+]
+
+
+def _alt(name, move, kicker, statement):
+    kw = {k: v for k, v in (("kicker", kicker), ("statement", statement)) if v}
+    if _have(name):
+        return S.illus, il_params(name, move, **kw)
+    return S.statement, dict(line=statement or kicker or " ", color=S.GREY)   # local check before the images exist
+
+
 def split5(T):
-    """Cut every beat longer than MAX_SHOT into equal shots; shot k>0 alternates a 1.06 / 1.0 punch-in."""
-    out = []
+    """Cut every beat longer than MAX_SHOT into <=5 s shots; every shot after the first is a NEW picture (ALTS)."""
+    out, i = [], 0
     for a, b, fn, p in T:
         d = b - a
         if d <= MAX_SHOT + 1e-6:
             out.append((a, b, fn, p))
             continue
         k = math.ceil(d / (MAX_SHOT - 0.2))
+        want, alts = ALTS[i] if i < len(ALTS) else (None, [])
+        name = getattr(fn, "__name__", "?")
+        if want != name or len(alts) != k - 1:
+            raise SystemExit(f"ALTS out of step at beat {i} ({name} {a:.1f}-{b:.1f}, {k} shots): {want} {len(alts)}")
+        i += 1
         step = d / k
-        for j in range(k):
-            pa, pb = a + j * step, a + (j + 1) * step
-            if j == 0:
-                g = fn
-            else:
-                g = _off(getattr(fn, "base", fn), pa - a + (getattr(fn, "_o", 0.0)),
-                         z=1.06 if j % 2 else 1.0, cx=0.5 + 0.04 * ((j % 3) - 1), cy=0.47)
-            out.append((pa, pb, g, p))
+        out.append((a, a + step, fn, p))
+        for j, spec in enumerate(alts, 1):
+            g, q = _alt(*spec)
+            out.append((a + j * step, a + (j + 1) * step, g, q))
+    if i != len(ALTS):
+        raise SystemExit(f"ALTS has {len(ALTS)} entries but only {i} long beats")
     return out
 
 
@@ -333,13 +394,14 @@ def build(tl):
     add(s("k5"), s("k6"), E.statement_v, v=1, line="Nothing here has been proven in court.", color=S.AMBER)
     IL(s("k6"), s("k7"), "k6_barrels_aging", "in", kicker="TENNESSEE", statement="Real barrels. Real whiskey.")
     IL(s("k7"), s("k8"), "k7_old_farm_field", "in", statement="Nearest Green.")
-    add(s("k8"), e("k8") + 0.8, S.statement, line="This is Siphon Files.", color=S.GREY)
-    add(e("k8") + 0.8, total, S.end_card)
+    add(s("k8"), e("k8") + 2.05, S.statement, line="This is Siphon Files.", color=S.GREY)
+    add(e("k8") + 2.05, total, S.end_card)
 
     T.sort(key=lambda x: x[0])
     fill_gaps(T)
     check_unique(T)
     T[:] = split5(T)
+    check_unique(T)
     check_no_flash(T)
     check_max_scene(T, total)
     return T, total
