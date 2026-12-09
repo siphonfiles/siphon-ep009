@@ -17,12 +17,16 @@ def oak_mat():
     m.use_nodes = True
     nt = m.node_tree
     p = nt.nodes["Principled BSDF"]
-    noise = nt.nodes.new("ShaderNodeTexWave")
-    noise.inputs["Scale"].default_value = 3.0
-    noise.inputs["Distortion"].default_value = 6.0
+    noise = nt.nodes.new("ShaderNodeTexWave")      # vertical staves: thin bands around the barrel, soft grain
+    noise.wave_type = "BANDS"
+    noise.bands_direction = "X"
+    noise.inputs["Scale"].default_value = 14.0
+    noise.inputs["Distortion"].default_value = 1.2
+    noise.inputs["Detail"].default_value = 4.0
     ramp = nt.nodes.new("ShaderNodeValToRGB")
-    ramp.color_ramp.elements[0].color = (*lib.srgb_to_lin((0.20, 0.11, 0.05)), 1)
-    ramp.color_ramp.elements[1].color = (*lib.srgb_to_lin((0.45, 0.27, 0.13)), 1)
+    ramp.color_ramp.elements[0].position = 0.35
+    ramp.color_ramp.elements[0].color = (*lib.srgb_to_lin((0.27, 0.15, 0.07)), 1)
+    ramp.color_ramp.elements[1].color = (*lib.srgb_to_lin((0.38, 0.22, 0.10)), 1)
     nt.links.new(noise.outputs["Fac"], ramp.inputs["Fac"])
     nt.links.new(ramp.outputs["Color"], p.inputs["Base Color"])
     p.inputs["Roughness"].default_value = 0.7
