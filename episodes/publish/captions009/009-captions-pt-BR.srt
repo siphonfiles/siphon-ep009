@@ -403,157 +403,157 @@ Essa movimentação é o centro da acusação de lavagem de dinheiro.
 Julho de 2025. O credor processa. Cerca de US$ 108 milhões, em três empréstimos.
 
 102
-00:06:41,395 --> 00:06:43,879
+00:06:41,395 --> 00:06:43,936
 No mesmo mês, Fawn Weaver diz publicamente que ela
 
 103
-00:06:43,919 --> 00:06:46,245
+00:06:43,976 --> 00:06:46,355
 comprou pessoalmente US$ 20 milhões em barris.
 
 104
-00:06:46,945 --> 00:06:50,050
+00:06:47,055 --> 00:06:50,160
 Em agosto, um juiz federal entrega a empresa a um administrador judicial.
 
 105
-00:06:50,451 --> 00:06:53,258
+00:06:50,561 --> 00:06:53,368
 O administrador judicial é um gestor externo nomeado pelo tribunal
 
 106
-00:06:53,298 --> 00:06:55,310
+00:06:53,408 --> 00:06:55,420
 para proteger os credores.
 
 107
-00:06:56,010 --> 00:06:59,210
+00:06:56,120 --> 00:06:59,320
 Os Weaver apontam para um homem. O diretor financeiro.
 
 108
-00:06:59,250 --> 00:07:02,360
+00:06:59,360 --> 00:07:02,470
 Dizem que ele escondeu contas e falsificou a assinatura dela.
 
 109
-00:07:03,060 --> 00:07:03,893
+00:07:03,170 --> 00:07:04,003
 Eles o demitem.
 
 110
-00:07:04,693 --> 00:07:08,387
+00:07:04,803 --> 00:07:08,497
 Junho de 2026. O administrador encerra os contratos dos Weaver.
 
 111
-00:07:09,087 --> 00:07:13,484
+00:07:09,196 --> 00:07:13,838
 Em 30 de novembro, Michael Senzaki se declara culpado. De quatro crimes federais.
 
 112
-00:07:13,984 --> 00:07:16,316
+00:07:14,339 --> 00:07:16,671
 E aceita cooperar com o governo.
 
 113
-00:07:16,716 --> 00:07:18,541
+00:07:17,071 --> 00:07:18,896
 Ele não é um mero espectador nesta história.
 
 114
-00:07:18,581 --> 00:07:21,223
+00:07:18,936 --> 00:07:21,578
 Ao se declarar culpado, admitiu seu próprio papel.
 
 115
-00:07:22,323 --> 00:07:24,974
+00:07:22,678 --> 00:07:25,329
 Quatro dias depois, os dois fundadores são presos.
 
 116
-00:07:25,574 --> 00:07:30,809
+00:07:25,930 --> 00:07:31,165
 No tribunal federal de Manhattan, cada um responde a seis acusações. Fraude de valores mobiliários. Fraude eletrônica.
 
 117
-00:07:30,849 --> 00:07:32,695
+00:07:31,205 --> 00:07:33,051
 Conspiração para lavagem de dinheiro.
 
 118
-00:07:33,195 --> 00:07:36,311
+00:07:33,550 --> 00:07:36,666
 Uma única acusação prevê até 30 anos.
 
 119
-00:07:36,911 --> 00:07:40,966
+00:07:37,266 --> 00:07:41,321
 Agora o caso segue em Manhattan, com o juiz P. Kevin Castel.
 
 120
-00:07:41,565 --> 00:07:43,160
+00:07:41,921 --> 00:07:43,516
 E existe um segundo caso.
 
 121
-00:07:43,200 --> 00:07:47,642
+00:07:43,556 --> 00:07:47,998
 A SEC processou a empresa, os dois fundadores e o ex-diretor financeiro.
 
 122
-00:07:47,682 --> 00:07:51,013
+00:07:48,038 --> 00:07:51,369
 Quer o dinheiro de volta e proibições de dirigir empresas.
 
 123
-00:07:54,413 --> 00:07:56,829
+00:07:54,769 --> 00:07:57,185
 Na internet, você vai ver uma afirmação o tempo todo.
 
 124
-00:07:56,869 --> 00:07:59,268
+00:07:57,225 --> 00:07:59,624
 Que o whiskey era feito por outra pessoa.
 
 125
-00:07:59,868 --> 00:08:01,598
+00:08:00,224 --> 00:08:01,954
 Nas primeiras garrafas, era.
 
 126
-00:08:01,638 --> 00:08:04,057
+00:08:01,994 --> 00:08:04,413
 Isso é comum no whiskey, e é legal.
 
 127
-00:08:04,657 --> 00:08:06,260
+00:08:05,012 --> 00:08:06,615
 Não é disso que trata este caso.
 
 128
-00:08:06,860 --> 00:08:08,448
+00:08:07,215 --> 00:08:08,803
 O caso é sobre os livros.
 
 129
-00:08:08,488 --> 00:08:11,743
+00:08:08,843 --> 00:08:12,098
 O que foi vendido, o que foi emprestado e quem ouviu o quê.
 
 130
-00:08:15,143 --> 00:08:20,684
+00:08:15,499 --> 00:08:21,040
 A promotoria estima o total em mais de US$ 250 milhões, de investidores e credores.
 
 131
-00:08:21,384 --> 00:08:25,255
+00:08:21,739 --> 00:08:25,610
 A SEC diz que mais de US$ 136 milhões vieram de investidores.
 
 132
-00:08:25,295 --> 00:08:28,018
+00:08:25,650 --> 00:08:28,373
 Muitos deles pequenos investidores comuns.
 
 133
-00:08:28,718 --> 00:08:32,179
+00:08:29,073 --> 00:08:32,534
 Segundo a denúncia, a grande maioria de quem comprou
 
 134
-00:08:32,219 --> 00:08:34,537
+00:08:32,574 --> 00:08:34,892
 ações perdeu todo o valor do investimento.
 
 135
-00:08:35,437 --> 00:08:37,157
+00:08:35,792 --> 00:08:37,512
 Na data em que este vídeo foi feito,
 
 136
-00:08:37,197 --> 00:08:40,365
+00:08:37,552 --> 00:08:40,720
 os advogados dos Weaver não tinham respondido publicamente às acusações.
 
 137
-00:08:41,165 --> 00:08:42,995
+00:08:41,520 --> 00:08:43,350
 Nada aqui foi provado na Justiça.
 
 138
-00:08:43,995 --> 00:08:47,814
+00:08:44,350 --> 00:08:48,169
 Em algum lugar do Tennessee, há barris de verdade ainda envelhecendo. Whiskey de verdade.
 
 139
-00:08:48,714 --> 00:08:52,404
+00:08:49,069 --> 00:08:52,759
 E um nome no rótulo que pertenceu a um homem que nunca foi pago pelo que sabia.
 
 140
-00:08:53,604 --> 00:08:56,186
+00:08:53,959 --> 00:08:56,541
 Isto é Siphon Files. Para onde foi o dinheiro.

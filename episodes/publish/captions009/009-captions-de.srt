@@ -403,157 +403,157 @@ Dieser Schritt ist der Kern des Geldwäschevorwurfs.
 Juli 2025. Der Kreditgeber klagt. Etwa 108 Mio. $, aus drei Krediten.
 
 102
-00:06:41,395 --> 00:06:43,879
+00:06:41,395 --> 00:06:43,936
 Im selben Monat sagt Fawn Weaver öffentlich, sie habe
 
 103
-00:06:43,919 --> 00:06:46,245
+00:06:43,976 --> 00:06:46,355
 persönlich Fässer für 20 Mio. $ gekauft.
 
 104
-00:06:46,945 --> 00:06:50,050
+00:06:47,055 --> 00:06:50,160
 Im August übergibt ein Bundesrichter die Firma einem Zwangsverwalter.
 
 105
-00:06:50,451 --> 00:06:53,258
+00:06:50,561 --> 00:06:53,368
 Ein Zwangsverwalter ist ein vom Gericht eingesetzter Manager,
 
 106
-00:06:53,298 --> 00:06:55,310
+00:06:53,408 --> 00:06:55,420
 um die Gläubiger zu schützen.
 
 107
-00:06:56,010 --> 00:06:59,210
+00:06:56,120 --> 00:06:59,320
 Die Weavers zeigen auf einen Mann. Ihren Finanzchef.
 
 108
-00:06:59,250 --> 00:07:02,360
+00:06:59,360 --> 00:07:02,470
 Er habe Rechnungen versteckt und ihre Unterschrift gefälscht.
 
 109
-00:07:03,060 --> 00:07:03,893
+00:07:03,170 --> 00:07:04,003
 Sie feuern ihn.
 
 110
-00:07:04,693 --> 00:07:08,387
+00:07:04,803 --> 00:07:08,497
 Juni 2026. Der Verwalter beendet die Verträge der Weavers.
 
 111
-00:07:09,087 --> 00:07:13,484
+00:07:09,196 --> 00:07:13,838
 Am 30. November bekennt sich Michael Senzaki schuldig. In vier Bundesdelikten.
 
 112
-00:07:13,984 --> 00:07:16,316
+00:07:14,339 --> 00:07:16,671
 Und er willigt ein, mit der Regierung zu kooperieren.
 
 113
-00:07:16,716 --> 00:07:18,541
+00:07:17,071 --> 00:07:18,896
 Er ist kein Zuschauer in dieser Geschichte.
 
 114
-00:07:18,581 --> 00:07:21,223
+00:07:18,936 --> 00:07:21,578
 Mit seinem Schuldbekenntnis gab er seine eigene Rolle zu.
 
 115
-00:07:22,323 --> 00:07:24,974
+00:07:22,678 --> 00:07:25,329
 Vier Tage später werden beide Gründer festgenommen.
 
 116
-00:07:25,574 --> 00:07:30,809
+00:07:25,930 --> 00:07:31,165
 Am Bundesgericht in Manhattan drohen jedem sechs Anklagepunkte. Wertpapierbetrug. Überweisungsbetrug.
 
 117
-00:07:30,849 --> 00:07:32,695
+00:07:31,205 --> 00:07:33,051
 Verschwörung zur Geldwäsche.
 
 118
-00:07:33,195 --> 00:07:36,311
+00:07:33,550 --> 00:07:36,666
 Ein einziger Punkt sieht bis zu 30 Jahre vor.
 
 119
-00:07:36,911 --> 00:07:40,966
+00:07:37,266 --> 00:07:41,321
 Nun geht der Fall in Manhattan weiter, vor Richter P. Kevin Castel.
 
 120
-00:07:41,565 --> 00:07:43,160
+00:07:41,921 --> 00:07:43,516
 Und es gibt ein zweites Verfahren.
 
 121
-00:07:43,200 --> 00:07:47,642
+00:07:43,556 --> 00:07:47,998
 Die SEC hat die Firma, beide Gründer und den Ex-Finanzchef verklagt.
 
 122
-00:07:47,682 --> 00:07:51,013
+00:07:48,038 --> 00:07:51,369
 Sie will das Geld zurück und Berufsverbote als Firmenchefs.
 
 123
-00:07:54,413 --> 00:07:56,829
+00:07:54,769 --> 00:07:57,185
 Online liest man immer wieder eine Behauptung.
 
 124
-00:07:56,869 --> 00:07:59,268
+00:07:57,225 --> 00:07:59,624
 Dass der Whiskey von jemand anderem gemacht wurde.
 
 125
-00:07:59,868 --> 00:08:01,598
+00:08:00,224 --> 00:08:01,954
 Bei den ersten Flaschen stimmte das.
 
 126
-00:08:01,638 --> 00:08:04,057
+00:08:01,994 --> 00:08:04,413
 Das ist bei Whiskey üblich und legal.
 
 127
-00:08:04,657 --> 00:08:06,260
+00:08:05,012 --> 00:08:06,615
 Darum geht es in diesem Fall nicht.
 
 128
-00:08:06,860 --> 00:08:08,448
+00:08:07,215 --> 00:08:08,803
 Es geht um die Bücher.
 
 129
-00:08:08,488 --> 00:08:11,743
+00:08:08,843 --> 00:08:12,098
 Was verkauft wurde, was geliehen war und wem was gesagt wurde.
 
 130
-00:08:15,143 --> 00:08:20,684
+00:08:15,499 --> 00:08:21,040
 Die Anklage beziffert die Summe auf über 250 Mio. $, von Investoren und Kreditgebern.
 
 131
-00:08:21,384 --> 00:08:25,255
+00:08:21,739 --> 00:08:25,610
 Laut SEC kamen über 136 Mio. $ von Investoren.
 
 132
-00:08:25,295 --> 00:08:28,018
+00:08:25,650 --> 00:08:28,373
 Viele davon kleine, normale Anleger.
 
 133
-00:08:28,718 --> 00:08:32,179
+00:08:29,073 --> 00:08:32,534
 Laut Anklage hat die große Mehrheit derer, die
 
 134
-00:08:32,219 --> 00:08:34,537
+00:08:32,574 --> 00:08:34,892
 Anteile kauften, ihre ganze Investition verloren.
 
 135
-00:08:35,437 --> 00:08:37,157
+00:08:35,792 --> 00:08:37,512
 Zum Zeitpunkt dieses Videos
 
 136
-00:08:37,197 --> 00:08:40,365
+00:08:37,552 --> 00:08:40,720
 hatten die Anwälte der Weavers sich nicht öffentlich zu den Vorwürfen geäußert.
 
 137
-00:08:41,165 --> 00:08:42,995
+00:08:41,520 --> 00:08:43,350
 Nichts davon ist vor Gericht bewiesen.
 
 138
-00:08:43,995 --> 00:08:47,814
+00:08:44,350 --> 00:08:48,169
 Irgendwo in Tennessee reifen echte Fässer. Echter Whiskey.
 
 139
-00:08:48,714 --> 00:08:52,404
+00:08:49,069 --> 00:08:52,759
 Und ein Name auf dem Etikett, der einem Mann gehörte, der nie für sein Wissen bezahlt wurde.
 
 140
-00:08:53,604 --> 00:08:56,186
+00:08:53,959 --> 00:08:56,541
 Das ist Siphon Files. Wohin das Geld floss.

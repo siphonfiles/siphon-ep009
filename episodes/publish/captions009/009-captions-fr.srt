@@ -403,157 +403,157 @@ Ce mouvement est au cœur de l'accusation de blanchiment.
 Juillet 2025. Le prêteur porte plainte. Environ 108 millions $, sur trois prêts.
 
 102
-00:06:41,395 --> 00:06:43,879
+00:06:41,395 --> 00:06:43,936
 Le même mois, Fawn Weaver affirme publiquement qu'elle a
 
 103
-00:06:43,919 --> 00:06:46,245
+00:06:43,976 --> 00:06:46,355
 personnellement acheté pour 20 millions $ de fûts.
 
 104
-00:06:46,945 --> 00:06:50,050
+00:06:47,055 --> 00:06:50,160
 En août, un juge fédéral confie l'entreprise à un administrateur judiciaire.
 
 105
-00:06:50,451 --> 00:06:53,258
+00:06:50,561 --> 00:06:53,368
 C'est un gérant externe nommé par le tribunal
 
 106
-00:06:53,298 --> 00:06:55,310
+00:06:53,408 --> 00:06:55,420
 pour protéger les créanciers.
 
 107
-00:06:56,010 --> 00:06:59,210
+00:06:56,120 --> 00:06:59,320
 Les Weaver désignent un homme. Leur directeur financier.
 
 108
-00:06:59,250 --> 00:07:02,360
+00:06:59,360 --> 00:07:02,470
 Ils disent qu'il a caché des factures et imité sa signature.
 
 109
-00:07:03,060 --> 00:07:03,893
+00:07:03,170 --> 00:07:04,003
 Ils le licencient.
 
 110
-00:07:04,693 --> 00:07:08,387
+00:07:04,803 --> 00:07:08,497
 Juin 2026. L'administrateur met fin aux contrats des Weaver.
 
 111
-00:07:09,087 --> 00:07:13,484
+00:07:09,196 --> 00:07:13,838
 Le 30 novembre, Michael Senzaki plaide coupable. De quatre crimes fédéraux.
 
 112
-00:07:13,984 --> 00:07:16,316
+00:07:14,339 --> 00:07:16,671
 Et il accepte de coopérer avec le gouvernement.
 
 113
-00:07:16,716 --> 00:07:18,541
+00:07:17,071 --> 00:07:18,896
 Ce n'est pas un simple témoin.
 
 114
-00:07:18,581 --> 00:07:21,223
+00:07:18,936 --> 00:07:21,578
 En plaidant coupable, il a reconnu son propre rôle.
 
 115
-00:07:22,323 --> 00:07:24,974
+00:07:22,678 --> 00:07:25,329
 Quatre jours plus tard, les deux fondateurs sont arrêtés.
 
 116
-00:07:25,574 --> 00:07:30,809
+00:07:25,930 --> 00:07:31,165
 Au tribunal fédéral de Manhattan, chacun fait face à six chefs. Fraude boursière. Fraude électronique.
 
 117
-00:07:30,849 --> 00:07:32,695
+00:07:31,205 --> 00:07:33,051
 Association en vue de blanchiment.
 
 118
-00:07:33,195 --> 00:07:36,311
+00:07:33,550 --> 00:07:36,666
 Un seul chef est passible de 30 ans au maximum.
 
 119
-00:07:36,911 --> 00:07:40,966
+00:07:37,266 --> 00:07:41,321
 La suite se joue à Manhattan, devant le juge P. Kevin Castel.
 
 120
-00:07:41,565 --> 00:07:43,160
+00:07:41,921 --> 00:07:43,516
 Et il y a une deuxième affaire.
 
 121
-00:07:43,200 --> 00:07:47,642
+00:07:43,556 --> 00:07:47,998
 La SEC poursuit l'entreprise, les deux fondateurs et l'ancien directeur financier.
 
 122
-00:07:47,682 --> 00:07:51,013
+00:07:48,038 --> 00:07:51,369
 Elle veut récupérer l'argent et leur interdire de diriger des sociétés.
 
 123
-00:07:54,413 --> 00:07:56,829
+00:07:54,769 --> 00:07:57,185
 En ligne, vous verrez une affirmation revenir sans cesse.
 
 124
-00:07:56,869 --> 00:07:59,268
+00:07:57,225 --> 00:07:59,624
 Que le whiskey était fait par quelqu'un d'autre.
 
 125
-00:07:59,868 --> 00:08:01,598
+00:08:00,224 --> 00:08:01,954
 Pour les premières bouteilles, oui.
 
 126
-00:08:01,638 --> 00:08:04,057
+00:08:01,994 --> 00:08:04,413
 C'est courant dans le whiskey, et c'est légal.
 
 127
-00:08:04,657 --> 00:08:06,260
+00:08:05,012 --> 00:08:06,615
 Ce n'est pas l'objet de cette affaire.
 
 128
-00:08:06,860 --> 00:08:08,448
+00:08:07,215 --> 00:08:08,803
 L'affaire porte sur les comptes.
 
 129
-00:08:08,488 --> 00:08:11,743
+00:08:08,843 --> 00:08:12,098
 Ce qui a été vendu, ce qui a été emprunté, et qui a su quoi.
 
 130
-00:08:15,143 --> 00:08:20,684
+00:08:15,499 --> 00:08:21,040
 Le parquet chiffre le total à plus de 250 millions $, d'investisseurs et de prêteurs.
 
 131
-00:08:21,384 --> 00:08:25,255
+00:08:21,739 --> 00:08:25,610
 La SEC dit que plus de 136 millions $ venaient d'investisseurs.
 
 132
-00:08:25,295 --> 00:08:28,018
+00:08:25,650 --> 00:08:28,373
 Beaucoup étaient de petits investisseurs ordinaires.
 
 133
-00:08:28,718 --> 00:08:32,179
+00:08:29,073 --> 00:08:32,534
 Selon l'acte, la grande majorité de ceux qui ont acheté
 
 134
-00:08:32,219 --> 00:08:34,537
+00:08:32,574 --> 00:08:34,892
 des parts ont perdu la totalité de leur investissement.
 
 135
-00:08:35,437 --> 00:08:37,157
+00:08:35,792 --> 00:08:37,512
 À la date de cette vidéo,
 
 136
-00:08:37,197 --> 00:08:40,365
+00:08:37,552 --> 00:08:40,720
 les avocats des Weaver n'avaient pas répondu publiquement aux accusations.
 
 137
-00:08:41,165 --> 00:08:42,995
+00:08:41,520 --> 00:08:43,350
 Rien n'a été prouvé devant un tribunal.
 
 138
-00:08:43,995 --> 00:08:47,814
+00:08:44,350 --> 00:08:48,169
 Quelque part dans le Tennessee, de vrais fûts vieillissent encore. Du vrai whiskey.
 
 139
-00:08:48,714 --> 00:08:52,404
+00:08:49,069 --> 00:08:52,759
 Et sur l'étiquette, le nom d'un homme qui n'a jamais été payé pour ce qu'il savait.
 
 140
-00:08:53,604 --> 00:08:56,186
+00:08:53,959 --> 00:08:56,541
 Ici Siphon Files. Là où l'argent est passé.

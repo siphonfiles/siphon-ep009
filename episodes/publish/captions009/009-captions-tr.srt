@@ -403,157 +403,157 @@ Bu hamle, kara para aklama suçlamasının özü.
 Temmuz 2025. Kredi veren dava açıyor. Üç kredide yaklaşık 108 milyon $.
 
 102
-00:06:41,395 --> 00:06:43,879
+00:06:41,395 --> 00:06:43,936
 Aynı ay Fawn Weaver açıkça, kendisinin
 
 103
-00:06:43,919 --> 00:06:46,245
+00:06:43,976 --> 00:06:46,355
 kişisel olarak 20 milyon $'lık fıçı aldığını söylüyor.
 
 104
-00:06:46,945 --> 00:06:50,050
+00:06:47,055 --> 00:06:50,160
 Ağustosta bir federal yargıç şirketi bir kayyuma veriyor.
 
 105
-00:06:50,451 --> 00:06:53,258
+00:06:50,561 --> 00:06:53,368
 Kayyum, mahkemenin görevlendirdiği dışarıdan bir yöneticidir;
 
 106
-00:06:53,298 --> 00:06:55,310
+00:06:53,408 --> 00:06:55,420
 alacaklıları korumak için.
 
 107
-00:06:56,010 --> 00:06:59,210
+00:06:56,120 --> 00:06:59,320
 Weaver'lar bir adamı işaret ediyor. Finans direktörlerini.
 
 108
-00:06:59,250 --> 00:07:02,360
+00:06:59,360 --> 00:07:02,470
 Faturaları sakladığını ve imzasını taklit ettiğini söylüyorlar.
 
 109
-00:07:03,060 --> 00:07:03,893
+00:07:03,170 --> 00:07:04,003
 Onu kovuyorlar.
 
 110
-00:07:04,693 --> 00:07:08,387
+00:07:04,803 --> 00:07:08,497
 Haziran 2026. Kayyum, Weaver'ların sözleşmelerini sonlandırıyor.
 
 111
-00:07:09,087 --> 00:07:13,484
+00:07:09,196 --> 00:07:13,838
 30 Kasım'da Michael Senzaki dört federal suçu kabul ediyor.
 
 112
-00:07:13,984 --> 00:07:16,316
+00:07:14,339 --> 00:07:16,671
 Ve hükümetle işbirliği yapmayı kabul ediyor.
 
 113
-00:07:16,716 --> 00:07:18,541
+00:07:17,071 --> 00:07:18,896
 Bu hikâyede seyirci değil.
 
 114
-00:07:18,581 --> 00:07:21,223
+00:07:18,936 --> 00:07:21,578
 Suçunu kabul ederek kendi rolünü de kabul etti.
 
 115
-00:07:22,323 --> 00:07:24,974
+00:07:22,678 --> 00:07:25,329
 Dört gün sonra iki kurucu da tutuklanıyor.
 
 116
-00:07:25,574 --> 00:07:30,809
+00:07:25,930 --> 00:07:31,165
 Manhattan federal mahkemesinde her biri altı suçlamayla karşı karşıya. Menkul kıymet dolandırıcılığı. Elektronik dolandırıcılık.
 
 117
-00:07:30,849 --> 00:07:32,695
+00:07:31,205 --> 00:07:33,051
 Kara para aklama için anlaşma.
 
 118
-00:07:33,195 --> 00:07:36,311
+00:07:33,550 --> 00:07:36,666
 Tek bir suçlamanın üst sınırı 30 yıl.
 
 119
-00:07:36,911 --> 00:07:40,966
+00:07:37,266 --> 00:07:41,321
 Dava şimdi Manhattan'da, Yargıç P. Kevin Castel önünde sürüyor.
 
 120
-00:07:41,565 --> 00:07:43,160
+00:07:41,921 --> 00:07:43,516
 Bir de ikinci dava var.
 
 121
-00:07:43,200 --> 00:07:47,642
+00:07:43,556 --> 00:07:47,998
 SEC şirkete, iki kurucuya ve eski finans direktörüne dava açtı.
 
 122
-00:07:47,682 --> 00:07:51,013
+00:07:48,038 --> 00:07:51,369
 Paranın iadesini ve şirket yönetme yasağı istiyor.
 
 123
-00:07:54,413 --> 00:07:56,829
+00:07:54,769 --> 00:07:57,185
 İnternette aynı iddiayı tekrar tekrar göreceksiniz.
 
 124
-00:07:56,869 --> 00:07:59,268
+00:07:57,225 --> 00:07:59,624
 Viskinin başkası tarafından yapıldığı.
 
 125
-00:07:59,868 --> 00:08:01,598
+00:08:00,224 --> 00:08:01,954
 İlk şişelerde öyleydi.
 
 126
-00:08:01,638 --> 00:08:04,057
+00:08:01,994 --> 00:08:04,413
 Bu viski dünyasında yaygın ve yasal.
 
 127
-00:08:04,657 --> 00:08:06,260
+00:08:05,012 --> 00:08:06,615
 Bu dava bununla ilgili değil.
 
 128
-00:08:06,860 --> 00:08:08,448
+00:08:07,215 --> 00:08:08,803
 Dava defterlerle ilgili.
 
 129
-00:08:08,488 --> 00:08:11,743
+00:08:08,843 --> 00:08:12,098
 Ne satıldı, ne ödünç alındı ve kime ne söylendi.
 
 130
-00:08:15,143 --> 00:08:20,684
+00:08:15,499 --> 00:08:21,040
 Savcılar toplamı yatırımcılar ve kredi verenlerden 250 milyon $'ın üzerinde hesaplıyor.
 
 131
-00:08:21,384 --> 00:08:25,255
+00:08:21,739 --> 00:08:25,610
 SEC'e göre 136 milyon $'dan fazlası yatırımcılardan geldi.
 
 132
-00:08:25,295 --> 00:08:28,018
+00:08:25,650 --> 00:08:28,373
 Birçoğu küçük, sıradan yatırımcılar.
 
 133
-00:08:28,718 --> 00:08:32,179
+00:08:29,073 --> 00:08:32,534
 İddianameye göre hisse alanların
 
 134
-00:08:32,219 --> 00:08:34,537
+00:08:32,574 --> 00:08:34,892
 büyük çoğunluğu yatırımının tamamını kaybetti.
 
 135
-00:08:35,437 --> 00:08:37,157
+00:08:35,792 --> 00:08:37,512
 Bu videonun yapıldığı tarihte,
 
 136
-00:08:37,197 --> 00:08:40,365
+00:08:37,552 --> 00:08:40,720
 Weaver'ların avukatları suçlamalara kamuoyu önünde yanıt vermemişti.
 
 137
-00:08:41,165 --> 00:08:42,995
+00:08:41,520 --> 00:08:43,350
 Buradaki hiçbir şey mahkemede kanıtlanmadı.
 
 138
-00:08:43,995 --> 00:08:47,814
+00:08:44,350 --> 00:08:48,169
 Tennessee'de bir yerde, hâlâ yıllanan gerçek fıçılar var. Gerçek viski.
 
 139
-00:08:48,714 --> 00:08:52,404
+00:08:49,069 --> 00:08:52,759
 Ve etikette, bildikleri için hiç para almamış bir adamın adı.
 
 140
-00:08:53,604 --> 00:08:56,186
+00:08:53,959 --> 00:08:56,541
 Burası Siphon Files. Paranın gittiği yer.

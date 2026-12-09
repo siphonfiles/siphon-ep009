@@ -403,157 +403,157 @@ Langkah itulah inti dakwaan pencucian uang.
 Juli 2025. Pemberi pinjaman menggugat. Sekitar $108 juta, dari tiga pinjaman.
 
 102
-00:06:41,395 --> 00:06:43,879
+00:06:41,395 --> 00:06:43,936
 Bulan itu juga, Fawn Weaver mengatakan secara publik bahwa dia
 
 103
-00:06:43,919 --> 00:06:46,245
+00:06:43,976 --> 00:06:46,355
 pribadi membeli tong senilai $20 juta.
 
 104
-00:06:46,945 --> 00:06:50,050
+00:06:47,055 --> 00:06:50,160
 Agustus, seorang hakim federal menyerahkan perusahaan ke kurator.
 
 105
-00:06:50,451 --> 00:06:53,258
+00:06:50,561 --> 00:06:53,368
 Kurator adalah pengelola dari luar yang ditunjuk pengadilan
 
 106
-00:06:53,298 --> 00:06:55,310
+00:06:53,408 --> 00:06:55,420
 untuk melindungi para kreditur.
 
 107
-00:06:56,010 --> 00:06:59,210
+00:06:56,120 --> 00:06:59,320
 Keluarga Weaver menunjuk satu orang. Kepala keuangan mereka.
 
 108
-00:06:59,250 --> 00:07:02,360
+00:06:59,360 --> 00:07:02,470
 Mereka bilang dia menyembunyikan tagihan dan memalsukan tanda tangannya.
 
 109
-00:07:03,060 --> 00:07:03,893
+00:07:03,170 --> 00:07:04,003
 Mereka memecatnya.
 
 110
-00:07:04,693 --> 00:07:08,387
+00:07:04,803 --> 00:07:08,497
 Juni 2026. Kurator mengakhiri kontrak keluarga Weaver.
 
 111
-00:07:09,087 --> 00:07:13,484
+00:07:09,196 --> 00:07:13,838
 Pada 30 November, Michael Senzaki mengaku bersalah. Atas empat kejahatan federal.
 
 112
-00:07:13,984 --> 00:07:16,316
+00:07:14,339 --> 00:07:16,671
 Dan dia setuju bekerja sama dengan pemerintah.
 
 113
-00:07:16,716 --> 00:07:18,541
+00:07:17,071 --> 00:07:18,896
 Dia bukan penonton dalam kisah ini.
 
 114
-00:07:18,581 --> 00:07:21,223
+00:07:18,936 --> 00:07:21,578
 Dengan mengaku bersalah, dia mengakui perannya sendiri.
 
 115
-00:07:22,323 --> 00:07:24,974
+00:07:22,678 --> 00:07:25,329
 Empat hari kemudian, kedua pendiri ditangkap.
 
 116
-00:07:25,574 --> 00:07:30,809
+00:07:25,930 --> 00:07:31,165
 Di pengadilan federal Manhattan, masing-masing menghadapi enam dakwaan. Penipuan sekuritas. Penipuan elektronik.
 
 117
-00:07:30,849 --> 00:07:32,695
+00:07:31,205 --> 00:07:33,051
 Persekongkolan pencucian uang.
 
 118
-00:07:33,195 --> 00:07:36,311
+00:07:33,550 --> 00:07:36,666
 Satu dakwaan saja diancam maksimal 30 tahun.
 
 119
-00:07:36,911 --> 00:07:40,966
+00:07:37,266 --> 00:07:41,321
 Selanjutnya, kasus ini berlanjut di Manhattan, di depan Hakim P. Kevin Castel.
 
 120
-00:07:41,565 --> 00:07:43,160
+00:07:41,921 --> 00:07:43,516
 Dan ada kasus kedua.
 
 121
-00:07:43,200 --> 00:07:47,642
+00:07:43,556 --> 00:07:47,998
 SEC menggugat perusahaan, kedua pendiri, dan mantan kepala keuangannya.
 
 122
-00:07:47,682 --> 00:07:51,013
+00:07:48,038 --> 00:07:51,369
 SEC ingin uangnya kembali, dan larangan memimpin perusahaan.
 
 123
-00:07:54,413 --> 00:07:56,829
+00:07:54,769 --> 00:07:57,185
 Di internet, Anda akan melihat satu klaim berulang-ulang.
 
 124
-00:07:56,869 --> 00:07:59,268
+00:07:57,225 --> 00:07:59,624
 Bahwa wiskinya dibuat orang lain.
 
 125
-00:07:59,868 --> 00:08:01,598
+00:08:00,224 --> 00:08:01,954
 Untuk botol-botol awal, memang begitu.
 
 126
-00:08:01,638 --> 00:08:04,057
+00:08:01,994 --> 00:08:04,413
 Itu lazim di dunia wiski, dan legal.
 
 127
-00:08:04,657 --> 00:08:06,260
+00:08:05,012 --> 00:08:06,615
 Kasus ini bukan soal itu.
 
 128
-00:08:06,860 --> 00:08:08,448
+00:08:07,215 --> 00:08:08,803
 Kasus ini soal pembukuan.
 
 129
-00:08:08,488 --> 00:08:11,743
+00:08:08,843 --> 00:08:12,098
 Apa yang dijual, apa yang dipinjam, dan siapa diberi tahu apa.
 
 130
-00:08:15,143 --> 00:08:20,684
+00:08:15,499 --> 00:08:21,040
 Jaksa menaksir totalnya lebih dari $250 juta, dari investor dan pemberi pinjaman.
 
 131
-00:08:21,384 --> 00:08:25,255
+00:08:21,739 --> 00:08:25,610
 SEC mengatakan lebih dari $136 juta berasal dari investor.
 
 132
-00:08:25,295 --> 00:08:28,018
+00:08:25,650 --> 00:08:28,373
 Banyak di antaranya investor kecil biasa.
 
 133
-00:08:28,718 --> 00:08:32,179
+00:08:29,073 --> 00:08:32,534
 Menurut dakwaan, sebagian besar orang yang membeli
 
 134
-00:08:32,219 --> 00:08:34,537
+00:08:32,574 --> 00:08:34,892
 saham kehilangan seluruh nilai investasinya.
 
 135
-00:08:35,437 --> 00:08:37,157
+00:08:35,792 --> 00:08:37,512
 Per tanggal video ini dibuat,
 
 136
-00:08:37,197 --> 00:08:40,365
+00:08:37,552 --> 00:08:40,720
 pengacara keluarga Weaver belum menanggapi dakwaan secara publik.
 
 137
-00:08:41,165 --> 00:08:42,995
+00:08:41,520 --> 00:08:43,350
 Tidak ada yang terbukti di pengadilan.
 
 138
-00:08:43,995 --> 00:08:47,814
+00:08:44,350 --> 00:08:48,169
 Di suatu tempat di Tennessee, ada tong sungguhan yang masih diperam. Wiski sungguhan.
 
 139
-00:08:48,714 --> 00:08:52,404
+00:08:49,069 --> 00:08:52,759
 Dan nama di labelnya milik seorang pria yang tak pernah dibayar atas apa yang dia tahu.
 
 140
-00:08:53,604 --> 00:08:56,186
+00:08:53,959 --> 00:08:56,541
 Ini Siphon Files. Ke mana uang itu pergi.
