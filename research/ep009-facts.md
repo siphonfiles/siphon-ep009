@@ -18,7 +18,7 @@ Data-limită a informației: **9 dec 2026**. Tot ce privește Fawn și Keith Wea
 
 ## Acuzațiile penale (S1, S2)
 - 6 capete de acuzare fiecare: conspirație (fraudă cu valori mobiliare + wire fraud), 3× fraudă cu valori mobiliare, wire fraud ce afectează o instituție financiară, conspirație la spălare de bani. Perioada: 2018–2026. Peste **$250M** obținuți de la investitori și creditori.
-- Arestări: vineri 4 dec 2026 — Fawn Weaver (50) la aeroportul DFW, Keith Weaver (54) în Eatonton, Georgia. Rechizitoriu desigilat luni 7 dec. Judecător: P. Kevin Castel (de confirmat).
+- Arestări: vineri 4 dec 2026 — Fawn Weaver (50) la aeroportul DFW, Keith Weaver (54) în Eatonton, Georgia. Rechizitoriu desigilat luni 7 dec. Judecător: P. Kevin Castel (confirmat în comunicatul SDNY, S2).
 - Fostul CFO **Michael Senzaki** a pledat vinovat pe 30 nov 2026 (4 infracțiuni, de confirmat), cooperează.
 - **Presiunea:** iun 2018, Fawn Weaver scrie că e „concerned about where we landed for Q2”; sep 2018 fixează ținta de 100% creștere anuală [S1 ¶3].
 - **Mecanisme (după acuzare):**

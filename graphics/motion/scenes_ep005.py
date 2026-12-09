@@ -694,7 +694,7 @@ def chapter_v(ctx, t, d, title, kicker, v=0):
     elif v == 2:    # typewriter title in mono, caret, kicker under a ruled line
         n = int(len(title) * clamp(prog(t, 0.1, 0.9)))
         sz = _fit(ctx, title, MONO, 88, 1500)
-        text(ctx, title[:n] + ("▌" if int(t * 3) % 2 == 0 else ""), W / 2, 560, INK, a, align="center",
+        text(ctx, title[:n] + ("_" if int(t * 3) % 2 == 0 else ""), W / 2, 560, INK, a, align="center",
              face=MONO, size=sz)
         _bar(ctx, W / 2 - 400 * p, 620, 800 * p, 2, a * 0.6, GREY)
         _mono(ctx, kicker, W / 2, 680, a * prog(t, 0.6, 0.4), AMBER, 26, "center")

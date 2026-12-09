@@ -227,6 +227,34 @@ def wrap(ctx, s, max_w, face=HEAD, size=60, bold=True):
             cur = trial
     if cur:
         lines.append(cur)
+    if len(lines) > 1:  # balance the lines: no one-word widows at the end
+        n, lo, hi = len(lines), 50.0, float(max_w)
+        for _ in range(14):
+            mid = (lo + hi) / 2
+            got, c = [], ""
+            for word in s.split():
+                trial = (c + " " + word).strip()
+                if ctx.text_extents(trial).x_advance > mid and c:
+                    got.append(c)
+                    c = word
+                else:
+                    c = trial
+            got.append(c)
+            if len(got) <= n:
+                hi = mid
+            else:
+                lo = mid
+        bal, c = [], ""
+        for word in s.split():
+            trial = (c + " " + word).strip()
+            if ctx.text_extents(trial).x_advance > hi and c:
+                bal.append(c)
+                c = word
+            else:
+                c = trial
+        bal.append(c)
+        if len(bal) == n:
+            lines = bal
     return lines
 
 

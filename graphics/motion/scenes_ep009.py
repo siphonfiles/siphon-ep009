@@ -681,7 +681,8 @@ def chapter_label(ctx, t, d, title, kicker, v=0):
         ctx.rectangle(-560, -150, 1120, 300)
         ctx.stroke()
         _label(ctx, kicker, 0, -70, a * clamp(q * 2), AMBER, 26, "center")
-        text(ctx, title.upper(), 0, 70, AMBER, a * clamp(q * 2), align="center", face=HEAD, size=110)
+        tsz = _fit(ctx, title.upper(), HEAD, 110, 1000)
+        text(ctx, title.upper(), 0, 70, AMBER, a * clamp(q * 2), align="center", face=HEAD, size=tsz)
         ctx.restore()
 
 
