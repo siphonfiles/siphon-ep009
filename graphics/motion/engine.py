@@ -138,6 +138,21 @@ elif THEME == "ep008":
     SERIF = os.environ.get("SIPHON_SERIF", "Noto Serif")
 
 
+# SIPHON_THEME=ep009 (Uncle Nearest, "the barrel"): charred-oak background, bourbon-amber accent, ledger cream for
+# numbers "in the books", red only for the numbers investors were told; backdrop: faint vertical barrel staves on the
+# right and ruled ledger lines scrolling slowly upward. Cormorant Garamond / DM Mono / Inter (OFL, downloaded).
+elif THEME == "ep009":
+    BG = (0x12 / 255, 0x0D / 255, 0x0A / 255)
+    AMBER = (0xD9 / 255, 0x8E / 255, 0x32 / 255)
+    INK = (0xEF / 255, 0xE4 / 255, 0xCC / 255)
+    GREY = (0x9A / 255, 0x8B / 255, 0x78 / 255)
+    DIM = (0x24 / 255, 0x1B / 255, 0x15 / 255)
+    RED = (0xE8 / 255, 0x4A / 255, 0x3C / 255)
+    HEAD = os.environ.get("SIPHON_HEAD", "Cormorant Garamond")
+    MONO = os.environ.get("SIPHON_MONO", "DM Mono")
+    SERIF = os.environ.get("SIPHON_SERIF", "Inter")
+
+
 # --- easing ------------------------------------------------------------------
 def clamp(x, a=0.0, b=1.0):
     return max(a, min(b, x))
@@ -586,6 +601,35 @@ def backdrop_dial(ctx, t):
     ctx.restore()
 
 
+def backdrop_staves(ctx, t):
+    """ep009 backdrop: faint barrel staves on the right edge + ruled ledger lines drifting up."""
+    ctx.save()
+    x0 = W - 420
+    for k in range(7):
+        x = x0 + k * 62
+        ctx.set_source_rgba(AMBER[0], AMBER[1], AMBER[2], 0.035 + 0.012 * (k % 2))
+        ctx.rectangle(x, -10, 56, H + 20)
+        ctx.fill()
+    for y in (170, H - 190):
+        ctx.set_source_rgba(INK[0], INK[1], INK[2], 0.05)
+        ctx.rectangle(x0 - 10, y, 7 * 62 + 20, 14)
+        ctx.fill()
+    off = (t * 6.0) % 54
+    ctx.set_line_width(1.2)
+    for k in range(-1, H // 54 + 2):
+        y = k * 54 - off
+        ctx.set_source_rgba(INK[0], INK[1], INK[2], 0.035)
+        ctx.move_to(60, y)
+        ctx.line_to(x0 - 40, y)
+        ctx.stroke()
+    ctx.set_source_rgba(RED[0], RED[1], RED[2], 0.05)
+    ctx.move_to(150, 0)
+    ctx.line_to(150, H)
+    ctx.stroke()
+    ctx.restore()
+
+
+
 # --- rendering ---------------------------------------------------------------
 _TIMELINE = None
 
@@ -612,6 +656,8 @@ def _render_frame(i):
         backdrop_lines(ctx, t)
     elif THEME == "ep008":
         backdrop_dial(ctx, t)
+    elif THEME == "ep009":
+        backdrop_staves(ctx, t)
     for start, end, fn, params in _TIMELINE:
         if start <= t < end:
             ctx.save()
