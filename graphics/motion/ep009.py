@@ -28,12 +28,12 @@ OUTSIDE = {"t4_airport_gate", "t6_georgia_house_night", "a9_billion_tower", "d2_
            "g1_courthouse_tn", "g9_manhattan_court", "k7_old_farm_field"}
 # light sources per image (x, y in the 1920x1080 frame, radius, mode): every light flickers (owner rule)
 LIGHTS = {
-    "a4_archive_boxes": (1910, 445, 140, "flicker"), "b1_late_office": (850, 240, 150, "flicker"),
+    "a4_archive_boxes": (1910, 445, 140, "flicker"), "b1_late_office": (528, 228, 150, "flicker"),
     "d9_red_stamp_desk": (180, 40, 200, "flicker"), "c8_two_stacks": (1850, 410, 180, "flicker"),
     "e4_ghost_company_door": (1720, 70, 80, "slow"), "f4_bank_vault_door": (950, 290, 90, "slow"),
     "g1_courthouse_tn": (1240, 1020, 60, "slow"), "g9_manhattan_court": (1780, 940, 70, "slow"),
     "t6_georgia_house_night": (850, 1110, 60, "slow"), "k6_barrels_aging": (2080, 150, 90, "flicker"),
-    "t7_empty_witness_chair": (1440, 1080, 160, "flicker"), "a8_bar_glow": (960, 300, 160, "slow"),
+    "t7_empty_witness_chair": (1440, 1080, 160, "flicker"), "a8_bar_glow": (1056, 180, 150, "flicker"),
 }
 FOG = {"k7_old_farm_field": dict(floor=0.45, speed=25, haze=0.15, density=0.35),
        "t6_georgia_house_night": dict(floor=0.5, speed=22, haze=0.12, density=0.3)}
