@@ -41,7 +41,7 @@ L = [
 ("b4b", "Why does that matter? Because a young company is valued on its growth. Double the sales, and you can ask investors for far more."),
 ("b5", "First trick. Orders that could still be cancelled were counted as sales."),
 ("b6", "The finance chief, Michael Senzaki, told them that was wrong. That's in the indictment too."),
-("b7", "Second. Sales were moved between quarters, to keep the streak alive."),
+("b7", "Second. Sales got moved from one quarter to another, to keep the streak alive."),
 ("b8", "One text, about the summer of twenty twenty, prosecutors say: add July the first and second into the second quarter."),
 ("b9", "In May twenty twenty-one, investors get an email. Triple-digit growth. For the tenth quarter in a row."),
 ("b10", "That streak, prosecutors say, was partly built by hand."),
