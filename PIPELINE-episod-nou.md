@@ -79,6 +79,15 @@ Scopul e un caz cu **cerere dovedită**. Pot fi cazuri noi (ultimele 1–6 luni)
 1. **Viteza videourilor mari:** vizualizările lor se citesc de două ori, la câteva ore distanță (sau la o zi). Dacă cresc doar cu zeci de vizualizări, cazul e stins, oricât de mari ar fi cifrele totale (Malone Lam, 9 dec: Caser 5,1M +26, Crumb 2,3M +68, CNA 2,3M +8 în câteva ore).
 2. **Videourile apărute în ultimele ~3 luni:** câte sunt și cât au strâns, separat pentru canale mari și pentru canale mici. Subiectul trece doar dacă și videourile recente strâng vizualizări (ținta: cel puțin un video recent cu peste ~100k, iar canalele mici recente cu mii, nu zeci–sute). Dacă doar canalele deja mari mai prind (ex. reeve 147k) și cele mici rămân la 1–3k, cazul pică pentru noi.
 O știre nouă pe un caz vechi (pledoarie, ședință) nu e dovadă de interes: se verifică cât a strâns chiar știrea (pledoaria lui Lam: CNA 57k).
+3. **Un video viral vechi nu dovedește cerere actuală.** Ambele citiri (ora + cifrele) se trec în `research/epNNN-topic.md`.
+
+**Ambalajul înaintea scriptului (obligatoriu, 9 dec 2026, Proprietarul; detalii în `research/youtube-growth-advice-2026-12.md`):** pentru fiecare finalist, în `research/epNNN-topic.md` intră:
+- **10–30 de titluri** și **2–3 schițe de thumbnail** desenate din cod (fără cotă), verificate la mărimea de telefon (~320 px). Dacă nicio schiță nu e clară și clickabilă, subiectul cade (Paddy Galloway: dacă nu poți face un titlu și un thumbnail clickabil, renunți la idee). Ținta: ~30% din timpul de research merge pe idee și ambalaj;
+- **cele 5 filtre de idee**, cu da/nu și o frază: (a) atrage publicul fidel, pe cel ocazional și pe cel nou? (b) se pune ușor într-un thumbnail? (c) pare nouă? (d) combină formate care au mai devenit virale? (e) stârnește entuziasm real când o povestești cuiva?
+- **„Cunoscut, dar neașteptat”:** ce format dovedit din alte nișe mutăm pe caz („$1 vs $100”, „10 minute vs 24 de ore”, comparații în trepte, „cum a ajuns aici, pas cu pas”);
+- **seria** în care intră cazul (playlist propriu, titluri recognoscibile), dacă există una.
+Candidații care nu intră acum se trec în `research/idea-bank.md` (~100 de titluri-candidat, fiecare cu testul de cerere și cel de interes recent bifate sau nu).
+
 
 1. **Lista de candidați (8–12).** Surse:
    - DefiLlama (hacks);
@@ -365,6 +374,8 @@ Total: 2 + 5 × 3 = **17 clipuri**.
 - Elementul cheie stă separat de lumina spotului sau a felinarului, ca să iasă în evidență.
 - Lizibil pe mobil (verifică la 320 px lățime).
 - Recomanzi varianta cea mai bună, cu argument; proprietarul alege. Cea aleasă devine `thumbnails/epNNN/epNNN_thumbnail_FINAL.jpg`.
+- **Reguli noi (9 dec 2026):** variantele pornesc din schițele aprobate la pasul 1, nu se inventează după montaj; fundal închis, **un singur punct focal**, 2–4 cuvinte mari, **un singur accent roșu**; **Thomas nu apare în thumbnail fără acordul proprietarului**.
+- **Test A/B la fiecare video** (Studio, până la 3 variante). La ~48 h se citesc CTR, durata medie și procentul mediu vizionat; dacă CTR e sub ~4%, se refac thumbnail-urile, **inclusiv la episoadele vechi**.
 
 ## 13. Link pentru telefon, apoi 4K
 
@@ -461,3 +472,14 @@ La predarea previzualizării, în `CLAUDE.md` al episodului se notează: câte r
 6. **Standard de profesionist cu 20+ ani** pe scenariu, design de motion graphics, montaj și sunet. Înainte de fiecare etapă: research scurt despre ce fac cei mai buni în etapa respectivă.
 7. **După draft, pipeline-ul merge automat** (voce, ilustrații, grafică, montaj, sunet la final, verificare, pachet de publicare), fără să mai așteptăm.
 
+## Primul minut, structura și metricile (Proprietarul, 9 dec 2026, pentru toate episoadele)
+
+Detalii și surse: `research/youtube-growth-advice-2026-12.md`.
+
+1. **Prima imagine confirmă exact** ce promit titlul și thumbnail-ul, în ~7 s.
+2. **Pe la 15–30 s**, Thomas sau naratorul spune ce urmează (harta episodului).
+3. **Pe la jumătate**, un moment care recâștigă atenția.
+4. **După ultima dezvăluire, finalul vine repede** (~30–45 s).
+5. **Povestea:** fiecare segment rezolvă o problemă și ridică una nouă (ritmul vine din probleme noi, nu din tăieturi rapide); „dar / așa că” între scene; lecția (cum să nu fii furat) stă în interiorul poveștii, nu în ambalaj.
+6. **Metricile urmărite la fiecare video** (la 48 h și la 7 zile): CTR, durata medie de vizionare, procentul mediu vizionat.
+7. **Nu luăm:** postare zilnică sau producție în masă (riscul „inauthentic content”), colaborări, Shorts ca motor principal.
