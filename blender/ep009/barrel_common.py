@@ -35,16 +35,27 @@ def ghost_mat():
 
 def barrel(loc, scale=1.0, rot=(0, 0, 0), oak=None, hoop=None):
     """Upright barrel ~0.9 tall, bulging staves, 4 dark hoops. Returns (body, hoops)."""
-    bpy.ops.mesh.primitive_cylinder_add(vertices=40, radius=0.3, depth=0.9, location=(0, 0, 0))
-    b = bpy.context.active_object
-    bpy.ops.object.mode_set(mode="EDIT")
-    bpy.ops.mesh.loopcut_slice(MESH_OT_loopcut={"number_cuts": 12, "edge_index": 1})
-    bpy.ops.object.mode_set(mode="OBJECT")
-    for v in b.data.vertices:
-        z = v.co.z / 0.45
-        k = 1 + 0.16 * (1 - z * z)
-        v.co.x *= k
-        v.co.y *= k
+    seg, rings = 40, 14
+    verts, faces = [], []
+    for r in range(rings + 1):
+        z = -0.45 + 0.9 * r / rings
+        k = 0.3 * (1 + 0.16 * (1 - (z / 0.45) ** 2))
+        for i in range(seg):
+            ang = 2 * math.pi * i / seg
+            verts.append((k * math.cos(ang), k * math.sin(ang), z))
+    for r in range(rings):
+        for i in range(seg):
+            a0, a1 = r * seg + i, r * seg + (i + 1) % seg
+            faces.append((a0, a1, a1 + seg, a0 + seg))
+    faces.append(tuple(range(seg - 1, -1, -1)))
+    faces.append(tuple(rings * seg + i for i in range(seg)))
+    me = bpy.data.meshes.new("barrel")
+    me.from_pydata(verts, [], faces)
+    me.update()
+    b = bpy.data.objects.new("barrel", me)
+    bpy.context.scene.collection.objects.link(b)
+    for poly in me.polygons:
+        poly.use_smooth = True
     b.data.materials.append(oak or oak_mat())
     hoops = []
     hm = hoop or lib.metal("hoop", (0.08, 0.07, 0.06), 0.45)
