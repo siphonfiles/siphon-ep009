@@ -1,11 +1,11 @@
-# Ep. 009 — Uncle Nearest: fișa de fapte v0 (research pentru scenariu)
+# Ep. 009 — Uncle Nearest: fișa de fapte v1 (research pentru scenariu)
 
 Data-limită a informației: **9 dec 2026**. Tot ce privește Fawn și Keith Weaver = **acuzații** („alleged / charged / prosecutors say”), prezumție de nevinovăție. Fără unghi rasial sau politic.
 
 ## Surse primare
 - **S1** Rechizitoriul SDNY, *U.S. v. Fawn Weaver and Keith Weaver*, 26 Cr. (desigilat 7 dec 2026): https://www.justice.gov/usao-sdny/media/1475836/dl
 - **S2** Comunicatul SDNY, 7 dec 2026, „Founders Of Uncle Nearest Whiskey Charged With Defrauding Investors And Lenders Of Over $250 Million”: https://www.justice.gov/usao-sdny/pr/founders-uncle-nearest-whiskey-charged-defrauding-investors-and-lenders-over-250
-- **S3** SEC, plângere civilă + comunicat, 7 dec 2026 (Weaver, Weaver, Senzaki, Uncle Nearest Inc.) — de descărcat PDF-ul plângerii de pe sec.gov
+- **S3** SEC, comunicatul 2026-123 (7 dec 2026) + plângerea civilă SDNY: https://www.sec.gov/newsroom/press-releases/2026-123-sec-charges-co-founders-former-cfo-tennessee-based-whiskey-company-uncle-nearest-fraudulently ; PDF: https://www.sec.gov/litigation/complaints/2026/comp-pr2026-123.pdf
 - **S4** Farm Credit Mid-America v. Uncle Nearest, E.D. Tenn. (depusă 28 iul 2025; receivership ordonat 14 aug 2025, jud. Charles E. Atchley Jr.)
 - **S5** NYT, Clay Risen, 25 iun 2016, „Jack Daniel's Embraces a Hidden Ingredient: Help From a Slave”
 - Secundare (doar orientare, de confirmat pe primare): Forbes 7 dec 2026; InvestmentNews 7 dec 2026; Whisky Advocate 15 aug 2025; WSMV 14 iul 2026; NPR/How I Built This 2021
@@ -41,7 +41,23 @@ Data-limită a informației: **9 dec 2026**. Tot ce privește Fawn și Keith Wea
 - 1 iun 2026: receiverul încheie contractele Weaverilor [WSMV, The Whiskey Wash].
 - Iul 2026: un document din instanță arată anchete SEC și SDNY [EURweb].
 
-## Ce lipsește / de verificat înainte de script
+## Confirmat în v1 (9 dec 2026, comunicatele S2 și S3 citite)
+- Pedepse maxime (statutare, S2): fraudă cu valori mobiliare 20 ani/cap (×3); conspirație la spălare de bani 20 ani; wire fraud ce afectează o instituție financiară 30 ani; conspirație fraudă 5 ani. **Nu le spunem ca „riscă 135 de ani”** (sentința o stabilește judecătorul); cel mult „up to 30 years on a single count”.
+- Judecător: P. Kevin Castel (Weaver). Senzaki (48) a pledat vinovat pe **30 nov 2026** în fața jud. John P. Cronan, la 4 capete, pe bază de Information; cooperează [S2].
+- Fawn Weaver arestată vineri 4 dec, după-amiaza, la DFW; Keith Weaver vineri seara în Eatonton, Georgia, unde locuiesc [S2]. Detenția/cauțiunea: nu apar în comunicat → nu se afirmă.
+- Citate oficiale (max. unul în episod, <15 cuvinte): „It was a calculated scheme to defraud those who entrusted the defendants with their money.” — U.S. Attorney Jamie McDonald [S2].
+- SEC [S3]: >$136M strânși de la investitori, mulți investitori retail din comunitatea de culoare; venituri raportate 2019–2024 >$275M, evidențele de vânzări arată **mai puțin de jumătate**; vânzare inventată de butoaie de **$37,8M** către un cumpărător care (presupus) nu exista; **$3,4M** acțiuni vândute prin entitate care nu deținea acțiunile. Numărul de investitori nu e în comunicat → nu se spune „65”.
+- Echilibru / poziția apărării: Fawn Weaver a dat public vina pe Senzaki (facturi ascunse, semnătura ei falsificată) [presă, 2025–2026]. Până la 9 dec 2026 nu am găsit o declarație a avocaților la rechizitoriu → replica spune că nu au răspuns public până la data videoului.
+- Context vizibilitate: martie 2026, Fawn Weaver apare ca investitor invitat la Shark Tank [WealthManagement, de confirmat pe ABC înainte de a o folosi].
+
+## Ce simte publicul (comentarii YouTube, Reddit, presă; doar pentru unghi, NU ca fapte)
+- Cârligul cel mai puternic: **inversarea** — CFO-ul pe care l-au acuzat ei a devenit martorul acuzării.
+- Confuzie frecventă: „fraudă = whiskey-ul era cumpărat de la alții (sourced)”. Nu e asta. Sourcing-ul e legal și obișnuit; acuzația e despre **registre**. Episodul o lămurește explicit (moment de „aha”).
+- Sentiment de moștenire furată (Nearest Green, urmașii lui) și dezamăgire a investitorilor mici. Tratat cu respect, fără unghi rasial sau politic.
+- Apetit de „American Greed”: mecanismul pas cu pas, cifra internă vs cifra raportată.
+- Explicatorul cel mai vizionat (Backstory Scribbles) folosește „cele patru trucuri”; noi construim pe **cronologia presiunii** (2018 → 2025) și pe un singur obiect-simbol: **butoiul** (vândut, împrumutat, inventat).
+
+## Ce mai rămâne deschis
 - Textul complet al comunicatului S2 (pedepse maxime pe capete, numele judecătorului, starea de detenție, data primei înfățișări).
 - Plângerea SEC (PDF) pentru cifrele $275,7M / $131,4M / $136M / 65 de investitori / vânzările de acțiuni de $3,4M.
 - Pledoaria lui Senzaki (informația, capetele, data).
