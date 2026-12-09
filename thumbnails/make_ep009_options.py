@@ -17,6 +17,7 @@ AMBER = (217, 142, 50)
 VARIANTS = {
     "A_never_sold": ("t1_single_barrel", [("$250M", RED), ("NEVER", WHITE), ("SOLD?", WHITE)], "UNCLE NEAREST", "right"),
     "B_only_on_paper": ("t2_ledger_barrel", [("ONLY ON", WHITE), ("PAPER?", RED)], "UNCLE NEAREST · $250M", "top"),
+    "D_billion_on_paper": ("t1_single_barrel", [("$1.1B", WHITE), ("WHISKEY", WHITE), ("ON PAPER?", RED)], "UNCLE NEAREST", "right"),
     "C_where_barrels": ("t1_single_barrel", [("WHERE ARE", WHITE), ("THE", WHITE), ("BARRELS?", RED)], "UNCLE NEAREST · $250M", "right"),
 }
 
