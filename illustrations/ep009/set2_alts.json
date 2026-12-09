@@ -1,0 +1,220 @@
+{
+ "style": " Cinematic 3D render for a premium investigative documentary, stylized realism with clean matte materials, low-key lighting with deep charred-oak brown and near-black shadows, a single warm bourbon-amber key light as the only strong accent, falling on the main subject only, soft volumetric haze, shallow depth of field, 35mm lens, clearly separated foreground, midground and background layers, tense restrained mood, fine film grain. No text, no letters, no numbers, no logos, no labels, no brand marks, no flags, no faces.",
+ "images": [
+  {
+   "id": "x01_sealed_barrel_dust",
+   "seed": 9200,
+   "prompt": "A dusty oak whiskey barrel with an unbroken wax seal over its bung, cobwebs on the iron hoops, untouched for years, one amber light from above."
+  },
+  {
+   "id": "x02_three_objects_table",
+   "seed": 9201,
+   "prompt": "On a dark wooden table, three objects in a row under one amber lamp: a stack of paper invoices, a brass key, and a small cloth money bag."
+  },
+  {
+   "id": "x03_city_window_dusk",
+   "seed": 9202,
+   "prompt": "View from a high hotel window over a modern Asian city skyline at dusk, a folded newspaper and a cup of tea on the windowsill in the foreground."
+  },
+  {
+   "id": "x04_old_hills_distillery",
+   "seed": 9203,
+   "prompt": "Rolling Tennessee hills at dawn in the eighteen hundreds, a small wooden distillery shed with smoke rising from its chimney, mist in the valley."
+  },
+  {
+   "id": "x05_distillery_brick_wall",
+   "seed": 9204,
+   "prompt": "Inside an old brick distillery, a blank bronze commemorative plaque mounted on the brick wall, lit by a warm spotlight, copper pipes in the background."
+  },
+  {
+   "id": "x06_office_night_calendar",
+   "seed": 9205,
+   "prompt": "A small company office at night, a paper wall calendar above an empty desk, one desk lamp on, chair pushed back."
+  },
+  {
+   "id": "x07_chalk_arrow",
+   "seed": 9206,
+   "prompt": "A dark chalkboard with a single steep upward chalk arrow drawn on it, a piece of chalk on the ledge, lit by one lamp."
+  },
+  {
+   "id": "x08_barrel_pyramid",
+   "seed": 9207,
+   "prompt": "A tall pyramid of stacked whiskey barrels in a dim warehouse, rising toward the rafters, one amber light at the very top."
+  },
+  {
+   "id": "x09_finance_office",
+   "seed": 9208,
+   "prompt": "An empty finance office at night, a desk with a printing calculator, stacked binders and a banker's lamp, the chair turned away."
+  },
+  {
+   "id": "x10_stamp_ledger",
+   "seed": 9209,
+   "prompt": "Close-up of a wooden rubber stamp standing on an open ledger page beside an ink pad, warm lamp light, dark desk."
+  },
+  {
+   "id": "x11_pawn_counter",
+   "seed": 9210,
+   "prompt": "A pawn shop counter with a single whiskey bottle and a paper claim ticket on it, a brass bell, dark shelves behind."
+  },
+  {
+   "id": "x12_two_ledgers",
+   "seed": 9211,
+   "prompt": "Two accounting ledgers side by side on a desk, one thin and one very thick, a single amber lamp between them."
+  },
+  {
+   "id": "x13_red_ink_ledger",
+   "seed": 9212,
+   "prompt": "An open ledger page with a long red ink line drawn down it, a fountain pen beside it, dark wooden desk."
+  },
+  {
+   "id": "x14_silos_dusk",
+   "seed": 9213,
+   "prompt": "Grain silos and a small rural bank building at dusk across an empty farm field, a gravel road leading to it."
+  },
+  {
+   "id": "x15_vault_door",
+   "seed": 9214,
+   "prompt": "A heavy round bank vault door standing slightly open, warm light spilling out, a dark marble lobby."
+  },
+  {
+   "id": "x16_rack_tags",
+   "seed": 9215,
+   "prompt": "Close-up of chalk-marked wooden tags hanging on empty barrel racks in a dark rickhouse, a beam of light across them."
+  },
+  {
+   "id": "x17_clipboard_racks",
+   "seed": 9216,
+   "prompt": "A clipboard with an inventory sheet hanging on a nail beside empty barrel racks, a flashlight beam crossing it."
+  },
+  {
+   "id": "x18_loading_dock",
+   "seed": 9217,
+   "prompt": "An empty loading dock at night with a few bare pallets, closed truck bay doors, one sodium lamp."
+  },
+  {
+   "id": "x19_sealed_envelope",
+   "seed": 9218,
+   "prompt": "A thick sealed envelope with a red wax seal lying on a dark desk under a lamp, a letter opener beside it."
+  },
+  {
+   "id": "x20_vineyard_barn",
+   "seed": 9219,
+   "prompt": "Rows of grapevines in a French cognac region at golden hour, an old stone barn in the distance."
+  },
+  {
+   "id": "x21_letters_table",
+   "seed": 9220,
+   "prompt": "A pile of opened official envelopes and folded letters on a kitchen table at night, one lamp, reading glasses."
+  },
+  {
+   "id": "x22_empty_suite",
+   "seed": 9221,
+   "prompt": "An empty unfurnished office suite with bare walls and a single folding chair, dust in a beam of light, a door ajar."
+  },
+  {
+   "id": "x23_study_armchair",
+   "seed": 9222,
+   "prompt": "A leather armchair in a dim private study, a crystal glass on a side table, rain on a tall window."
+  },
+  {
+   "id": "x24_border_trucks",
+   "seed": 9223,
+   "prompt": "A line of cargo trucks waiting at a desert border crossing at dusk, headlights on, dust in the air."
+  },
+  {
+   "id": "x25_new_checkbook",
+   "seed": 9224,
+   "prompt": "A brand new checkbook and a small brass key on a dark desk, a cut red cord lying next to them, lamp light."
+  },
+  {
+   "id": "x26_cash_stacks",
+   "seed": 9225,
+   "prompt": "Neat stacks of banknotes on a steel table in a dim vault room, a single overhead lamp."
+  },
+  {
+   "id": "x27_lender_desk",
+   "seed": 9226,
+   "prompt": "A banker's desk with an open folder of financial statements and a magnifying glass on top, cold office light behind."
+  },
+  {
+   "id": "x28_legal_stack",
+   "seed": 9227,
+   "prompt": "A tall stack of legal filings bound with black clips on a courtroom table, warm light, empty benches behind."
+  },
+  {
+   "id": "x29_press_mics",
+   "seed": 9228,
+   "prompt": "A cluster of microphones on a podium in an empty press room, a single spotlight, rows of empty chairs."
+  },
+  {
+   "id": "x30_padlocked_gate",
+   "seed": 9229,
+   "prompt": "A padlocked iron gate with a heavy chain in front of a distillery yard at dusk."
+  },
+  {
+   "id": "x31_signature_line",
+   "seed": 9230,
+   "prompt": "A fountain pen resting on a document beside an empty signature line, a desk lamp, dark office."
+  },
+  {
+   "id": "x32_judge_bench",
+   "seed": 9231,
+   "prompt": "A judge's bench with a wooden gavel in an empty dark courtroom, one amber light."
+  },
+  {
+   "id": "x33_box_on_desk",
+   "seed": 9232,
+   "prompt": "An empty office desk with a cardboard box of belongings on it, a desk plant and folders inside the box, one lamp."
+  },
+  {
+   "id": "x34_courthouse_columns_night",
+   "seed": 9233,
+   "prompt": "A grand federal courthouse with tall stone columns at night, wet street reflecting the lamps."
+  },
+  {
+   "id": "x35_archive_boxes",
+   "seed": 9234,
+   "prompt": "Rows of white archive boxes on metal shelves in a government records room, cool light."
+  },
+  {
+   "id": "x36_empty_boardroom",
+   "seed": 9235,
+   "prompt": "An empty corporate boardroom with a long table and chairs pushed in, lights dimmed, a city view at night."
+  },
+  {
+   "id": "x37_laptop_glow",
+   "seed": 9236,
+   "prompt": "A laptop on a dark desk seen from behind its screen, the glow lighting the keyboard and a coffee mug."
+  },
+  {
+   "id": "x38_bottling_line",
+   "seed": 9237,
+   "prompt": "A whiskey bottling line with rows of amber bottles moving on a conveyor, warm factory light."
+  },
+  {
+   "id": "x39_three_ledgers",
+   "seed": 9238,
+   "prompt": "Three closed leather ledgers stacked on a desk, tied with a string, one amber lamp."
+  },
+  {
+   "id": "x40_long_empty_aisle",
+   "seed": 9239,
+   "prompt": "A very long empty rickhouse aisle with empty barrel racks receding into darkness."
+  },
+  {
+   "id": "x41_kitchen_statements",
+   "seed": 9240,
+   "prompt": "Investment account statements spread on a modest kitchen table at night, reading glasses and a mug."
+  },
+  {
+   "id": "x42_torn_certificate",
+   "seed": 9241,
+   "prompt": "A torn ornate paper certificate with decorative borders lying on a dark wooden floor."
+  },
+  {
+   "id": "x43_law_office_door",
+   "seed": 9242,
+   "prompt": "A closed law office door with frosted glass at night, a dim hallway light."
+  }
+ ]
+}
