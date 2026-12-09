@@ -117,7 +117,7 @@ ALTS = [
     ("illus", [("x14_silos_dusk", "right", None, "Owned by its own borrowers.")]),
     ("credit_line", [("x15_vault_door", "in", "END OF 2023", "Credit line: more than $100M.")]),
     ("illus", [("x16_rack_tags", "left", None, "Lent against barrels.")]),
-    ("rack_outline", [("x17_clipboard_racks", "in", "PER THE INDICTMENT", "Only a fraction were ever bought.")]),
+    (("rack_outline", "clip3d"), [("x17_clipboard_racks", "in", "PER THE INDICTMENT", "Only a fraction were ever bought.")]),
     ("quote_v", [("x18_loading_dock", "right", None, "The distributor never came close.")]),
     ("illus", [("x19_sealed_envelope", "in", "END OF 2023 · TO THE LENDER", None)]),
     ("illus", [("x20_vineyard_barn", "right", None, "A new cognac business.")]),
@@ -165,7 +165,7 @@ def split5(T):
         k = math.ceil(d / (MAX_SHOT - 0.2))
         want, alts = ALTS[i] if i < len(ALTS) else (None, [])
         name = getattr(fn, "__name__", "?")
-        if want != name or len(alts) != k - 1:
+        if name not in ((want,) if isinstance(want, str) else want) or len(alts) != k - 1:
             raise SystemExit(f"ALTS out of step at beat {i} ({name} {a:.1f}-{b:.1f}, {k} shots): {want} {len(alts)}")
         i += 1
         step = d / k
