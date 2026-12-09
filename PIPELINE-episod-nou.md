@@ -450,3 +450,14 @@ Luate din felul în care lucrează Kurzgesagt (videoul lor despre producție, 20
 4. **Muzica și efectele se pun la final, pe imaginea terminată.** Cronologia vocii rămâne prima (grafica se sincronizează pe ea), dar intrările și ieșirile muzicii, accentele și efectele sonore se așază după ce montajul e gata, pe momentele importante din imagine (în primul rând scenele-cheie), apoi se reface masterul. Muzica nu se fixează înainte de a vedea montajul.
 
 La predarea previzualizării, în `CLAUDE.md` al episodului se notează: câte rescrieri a avut scriptul, unde e planul vizual și care au fost scenele-cheie.
+
+## Standardul de calitate (Proprietarul, 9 dec 2026, pentru toate episoadele)
+
+1. **Fișa de fapte se rafinează, nu doar se scrie.** După sursele primare se citesc și alte relatări: presă, Reddit, rețele sociale, web, videourile YouTube mari despre caz și **comentariile lor** (ce întreabă oamenii, ce îi revoltă, ce greșesc, ce nu înțeleg). Afirmațiile din script rămân pe surse primare; restul ne spune ce vrea publicul și ce unghi lipsește.
+2. **Fiecare scenă e de maxim interes.** Pentru fiecare scenă se face research: ce imagine, ce detaliu concret, ce întrebare deschide, ce emoție. Se folosesc `research/retention-psychology.md`, `suspense-storytelling.md`, `title-psychology.md` și se completează cu ce mai găsim.
+3. **Nicio scenă peste 5 secunde.** Imaginea se schimbă cel târziu la 5 s (tăietură, grafic nou, mișcare nouă, element nou intrat în cadru). Garda din `epNNN.py` verifică automat durata fiecărei scene și oprește randarea dacă vreuna trece de 5 s.
+4. **Draft de scenariu impecabil înainte de producție.** Cel puțin trei treceri: structură și tensiune, verificarea fiecărei afirmații pe surse, apoi limbă (gramatică, punctuație, ritm, intonație, emoție, cuvinte care sună bine rostite). LanguageTool la final.
+5. **Exprimare impecabilă:** propoziții scurte, scrise pentru ureche; punctuația dictează intonația vocii (punct = cădere, virgulă = respirație, întrebare = urcare); fiecare replică are o emoție notată.
+6. **Standard de profesionist cu 20+ ani** pe scenariu, design de motion graphics, montaj și sunet. Înainte de fiecare etapă: research scurt despre ce fac cei mai buni în etapa respectivă.
+7. **După draft, pipeline-ul merge automat** (voce, ilustrații, grafică, montaj, sunet la final, verificare, pachet de publicare), fără să mai așteptăm.
+
