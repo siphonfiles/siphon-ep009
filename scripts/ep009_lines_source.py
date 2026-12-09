@@ -66,7 +66,7 @@ L = [
 ("d5", "At least sixteen million dollars' worth. Only a fraction of them, the indictment says, were ever bought."),
 ("d6", "December twenty twenty-three. Fawn Weaver tells the lender a distributor has committed to more than two hundred and fifty thousand cases."),
 ("d7", "Prosecutors say that number was her own target. The distributor never came close."),
-("d8", "So was the balance sheet sent to the lender for the end of that year, according to the indictment."),
+("d8", "The balance sheet sent to the lender for the end of that year was false too, according to the indictment."),
 ("d9", "In January twenty twenty-four, the loan goes into default."),
 # RE-ENGAGEMENT
 ("r1", "At this point, the company is behind on more than a hundred million dollars of debt."),
