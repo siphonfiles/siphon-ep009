@@ -32,5 +32,8 @@
 9. **h1–h4** Lămurirea neînțelegerii („sourced” e legal; cazul e despre registre).
 10. **k6–k8** Revenire la butoaiele reale și la câmpul vechi: încheiere pe Nearest Green.
 
+## Harta episodului (regula 21)
+**m1** (~0:30, după t8): naratorul spune ce urmează; pe ecran, trei rânduri care se bifează pe rând: DOUBLED · BORROWED · MOVED (două planuri ≤5 s).
+
 ## Sunet (la final, pe imaginea terminată)
 Teaser cu lovituri de bas pe t3, t5, t7; muzică doar sub narațiune, niciodată tăiată (intrări ~3 s, ieșiri ~4 s); liniște scurtă înainte de c10, d7, g9. Efecte: ștampilă, foșnet de registru, lemn de butoi, ușă de seif.
