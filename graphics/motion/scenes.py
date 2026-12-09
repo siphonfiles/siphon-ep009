@@ -1224,7 +1224,7 @@ def _snow(ctx, t, a, seed):
 
 def illus(ctx, t, d, name, move="in", kicker=None, line=None, statement=None, source=None,
           dim=0.0, motes=True, warm=True, fi=0.35, fo=0.35, fog=None, glows=None,
-          flick=None, ripple=None, snow=False):
+          flick=None, ripple=None, snow=False, kicker_top=False):
     """An illustration with a slow 2.5D camera move, drifting dust in the light and optional text."""
     a = fade_io(t, d, fi, fo)
     u = clamp(t / max(d, 0.01))
@@ -1246,7 +1246,15 @@ def illus(ctx, t, d, name, move="in", kicker=None, line=None, statement=None, so
     if dim > 0:
         rgba(ctx, (0, 0, 0), dim * a)
         ctx.paint()
-    if kicker or line:
+    if kicker and kicker_top and not line:   # keep the bottom clear when the subject sits low in the frame
+        g = cairo.LinearGradient(0, 0, 0, H * 0.35)
+        g.add_color_stop_rgba(0, 0.03, 0.02, 0.06, 0.75 * a)
+        g.add_color_stop_rgba(1, 0, 0, 0, 0)
+        ctx.set_source(g)
+        ctx.paint()
+        p = ease_out(prog(t, 0.3, 0.8))
+        text(ctx, kicker, 142, 150, AMBER, a * p, face=MONO, size=32, bold=False, tracking=7)
+    elif kicker or line:
         g = cairo.LinearGradient(0, H * 0.42, 0, H)
         g.add_color_stop_rgba(0, 0, 0, 0, 0)
         g.add_color_stop_rgba(0.55, 0.03, 0.02, 0.06, 0.66 * a)

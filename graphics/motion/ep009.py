@@ -200,7 +200,7 @@ def build(tl):
     IL(s("b7"), s("b8"), "b7_calendar_tear", "in", kicker="SECOND TRICK", statement="Sales moved between quarters.")
     add(s("b8"), frac("b8", 0.62), N.calendar_move, source="[S1]")
     add(frac("b8", 0.62), s("b9"), E.statement_v, v=0, line="One text, per prosecutors: July 1 and 2 into Q2.")
-    IL(s("b9"), frac("b9", 0.5), "b9_email_glow", "in", kicker="MAY 2021 · EMAIL TO INVESTORS", source="[S1]")
+    IL(s("b9"), frac("b9", 0.5), "b9_email_glow", "in", kicker="MAY 2021 · EMAIL TO INVESTORS", kicker_top=True, source="[S1]")
     add(frac("b9", 0.5), e("b10") + 0.7, N.streak_dots, source="[S1]")
     add(e("b10") + 0.7, s("c1"), E.chapter_v, v=2, title="The barrel", kicker="CHAPTER 3 · 2021")
 
