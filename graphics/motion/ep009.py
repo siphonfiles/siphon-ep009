@@ -27,13 +27,15 @@ MAX_SHOT = 5.0
 OUTSIDE = {"t4_airport_gate", "t6_georgia_house_night", "a9_billion_tower", "d2_farmland_bank", "d6_truck_yard_empty",
            "g1_courthouse_tn", "g9_manhattan_court", "k7_old_farm_field"}
 # light sources per image (x, y in the 1920x1080 frame, radius, mode): every light flickers (owner rule)
-LIGHTS = {
-    "a4_archive_boxes": (1910, 445, 140, "flicker"), "b1_late_office": (528, 228, 150, "flicker"),
-    "d9_red_stamp_desk": (180, 40, 200, "flicker"), "c8_two_stacks": (1850, 410, 180, "flicker"),
-    "e4_ghost_company_door": (1720, 70, 80, "slow"), "f4_bank_vault_door": (950, 290, 90, "slow"),
-    "g1_courthouse_tn": (1240, 1020, 60, "slow"), "g9_manhattan_court": (1780, 940, 70, "slow"),
-    "t6_georgia_house_night": (850, 1110, 60, "slow"), "k6_barrels_aging": (2080, 150, 90, "flicker"),
-    "t7_empty_witness_chair": (1440, 1080, 160, "flicker"), "a8_bar_glow": (1056, 180, 150, "flicker"),
+LIGHTS = {  # image pixels (2048x1152): the lamp / the brightest light pool of each still
+    "a4_archive_boxes": (904, 778, 260, "flicker"), "b1_late_office": (563, 240, 200, "flicker"),
+    "d9_red_stamp_desk": (586, 40, 260, "flicker"), "c8_two_stacks": (1068, 581, 240, "flicker"),
+    "e4_ghost_company_door": (875, 260, 200, "slow"), "f4_bank_vault_door": (1001, 161, 220, "slow"),
+    "g1_courthouse_tn": (1321, 537, 160, "slow"), "g9_manhattan_court": (1036, 381, 200, "slow"),
+    "t6_georgia_house_night": (912, 682, 160, "slow"), "k6_barrels_aging": (166, 62, 240, "flicker"),
+    "t7_empty_witness_chair": (909, 414, 260, "flicker"), "a8_bar_glow": (1126, 190, 220, "flicker"),
+    "d4_empty_rack": (818, 227, 240, "flicker"), "h2_still_room_modern": (592, 722, 220, "slow"),
+    "c2_rickhouse_rows": (1007, 233, 240, "slow"), "t4_airport_gate": (1016, 135, 220, "slow"),
 }
 FOG = {"k7_old_farm_field": dict(floor=0.45, speed=25, haze=0.15, density=0.35),
        "t6_georgia_house_night": dict(floor=0.5, speed=22, haze=0.12, density=0.3)}
@@ -49,8 +51,7 @@ def il_params(name, move="in", **p):
         q["motes"] = False
     if name in LIGHTS:
         x, y, r, mode = LIGHTS[name]
-        q["flick"] = dict(lights=[dict(x=x * 1920 / 2048 if x > 1920 else x, y=y * 1080 / 1152 if y > 1080 else y,
-                                       r=r, thr=0.55, amb=0.5)], mode=mode,
+        q["flick"] = dict(lights=[dict(x=x, y=y, r=r, thr=0.55, amb=0.5)], mode=mode,
                           depth=0.3 if mode == "flicker" else 0.45, seed=sum(map(ord, name)) % 97)
     if name in FOG:
         q["fog"] = FOG[name]
