@@ -21,7 +21,7 @@ Procesul e **recurent**. De fiecare dată când un episod e gata și proprietaru
 |---|---|
 | ep. 001 | publicat pe 23 nov |
 | ep. 002 | publicat pe 28 nov 2026, ~11:24 (mai devreme decât programarea din 30 nov) |
-| ep. 003 | programat pe 7 dec |
+| ep. 003 | publicat pe 4 dec 2026, ~15:50 (mai devreme decât programarea din 7 dec) |
 | ep. 004 | **14 dec**; 4K și upload cel târziu pe 13 dec |
 
 Ritmul: **un episod pe săptămână, lunea la 18:00**. Un episod durează de obicei **3–6 zile**, pentru că singura limită reală e cota zilnică de Hugging Face.
@@ -75,6 +75,11 @@ Scopul e un caz cu **cerere dovedită**. Pot fi cazuri noi (ultimele 1–6 luni)
 
 **Pragul de cerere (obligatoriu, 28 nov 2026, de la ep. 006):** un subiect intră în finală doar dacă pe YouTube există deja **cel puțin 2–3 videouri dedicate cazului, de la canale diferite, cu peste 200.000 de vizualizări fiecare**. Dacă nu există, subiectul cade, oricât de bună e povestea. **Concurența mică nu e argument:** dacă cel mai văzut video pe un caz are câteva mii de vizualizări, asta înseamnă că nu-l caută nimeni, nu că e loc liber (greșeala de la ep. 001 Drift și ep. 002 Bitget: ~15–20 de vizualizări în prima săptămână, aproape toate din căutare). Cifrele găsite se trec în `research/epNNN-topic.md`.
 
+**Interesul recent (obligatoriu, 9 dec 2026, Proprietarul, după ep. 009 / Malone Lam):** pragul de mai sus nu ajunge; cazul trebuie să fie căutat **acum**, nu doar acum un an. Se măsoară două lucruri și se trec în `research/epNNN-topic.md`:
+1. **Viteza videourilor mari:** vizualizările lor se citesc de două ori, la câteva ore distanță (sau la o zi). Dacă cresc doar cu zeci de vizualizări, cazul e stins, oricât de mari ar fi cifrele totale (Malone Lam, 9 dec: Caser 5,1M +26, Crumb 2,3M +68, CNA 2,3M +8 în câteva ore).
+2. **Videourile apărute în ultimele ~3 luni:** câte sunt și cât au strâns, separat pentru canale mari și pentru canale mici. Subiectul trece doar dacă și videourile recente strâng vizualizări (ținta: cel puțin un video recent cu peste ~100k, iar canalele mici recente cu mii, nu zeci–sute). Dacă doar canalele deja mari mai prind (ex. reeve 147k) și cele mici rămân la 1–3k, cazul pică pentru noi.
+O știre nouă pe un caz vechi (pledoarie, ședință) nu e dovadă de interes: se verifică cât a strâns chiar știrea (pledoaria lui Lam: CNA 57k).
+
 1. **Lista de candidați (8–12).** Surse:
    - DefiLlama (hacks);
    - Rekt.news;
@@ -96,7 +101,7 @@ Scopul e un caz cu **cerere dovedită**. Pot fi cazuri noi (ultimele 1–6 luni)
 
    **Ce arată datele reale (27 nov 2026, `research/competitor-performance-2026-11.md`):** cererea contează mai mult decât concurența mică. Hack-urile de nișă cu cerere mică (Drift, Bitget) au plafon jos: canalele noi fac acolo sute de vizualizări, chiar și Coin Bureau ~70k. Prioritate la subiectele cu: (a) **un caz uriaș cât e fierbinte** (Gloam, canal nou, 2,5M pe Binance la ~1 săptămână după hack); (b) **un brand sau un caz pe care lumea îl caută de ani** (Ledger, Mt. Gox, Bitfinex, Thodex, QuadrigaCX), chiar cu mai multă concurență, dacă există un unghi nou; (c) **un om în centrul poveștii**, nu un exploit tehnic. Dacă în timpul producției apare un hack mare nou, semnalează-l imediat proprietarului ca episod rapid.
 3. **Psihologia audienței** pentru fiecare dintre cei 3 finaliști:
-   - **cine** se uită: bărbați de 18–49 de ani, deținători de crypto, oameni pasionați de securitate, fani true crime;
+   - **cine** se uită: bărbați de 18–49 de ani, fani true crime și documentare despre escrocherii, oameni pasionați de securitate și internet, deținători de crypto (canalul nu mai e doar de crypto, din 6 dec 2026);
    - **ce frică sau ce nevoie** atinge cazul: „poate să mi se întâmple și mie”, auto-protecție, satisfacția „eu n-aș fi căzut”, curiozitatea „cum e posibil”;
    - **ce întrebare precisă** își pune spectatorul și o poate închide video-ul;
    - **de ce acum**: un proces în curs, fonduri care încă se mișcă, o lecție practică pentru oricine are un portofel.
@@ -345,7 +350,12 @@ Total: 2 + 5 × 3 = **17 clipuri**.
    - cifra din titlu = cifra din primele 30 s;
    - fără clickbait neplătit în video.
    - **tiparul care câștigă la documentarele mari (27 nov 2026):** o persoană/un grup + suma + o răsturnare concretă („How a 15-Year-Old Stole $24,000,000 in Bitcoin”, „They Stole $240,000,000 Then Got Kidnapped”); propune cel puțin o variantă pe tiparul ăsta lângă „Inside X”.
-3. 3–5 propuneri cu argumentul fiecăreia. Recomanzi una.
+3. **Titlul se construiește din ce caută oamenii (Proprietarul, 6 dec 2026: YouTube nu ne recomandă încă, deci trebuie să fim găsiți din căutare).** Înainte de orice propunere:
+   - **scoți sugestiile de completare ale YouTube** pentru 8–12 cuvinte-sămânță ale subiectului (din Chrome, pe o pagină youtube.com: `fetch('https://suggestqueries-clients6.youtube.com/complete/search?client=youtube&ds=yt&q=…')`; rezultatul se curăță de semne înainte de afișare, altfel e blocat). Sugestiile arată ce se caută, nu cât de des;
+   - **verifici prima pagină de rezultate (sortare implicită) pentru fiecare expresie-țintă** și o încadrezi: (a) *blocată* = doar videouri de 200k+ de la redacții/canale mari → nu urcăm acolo; (b) *fără volum* = canale mici apar sus, dar au zeci–sute de vizualizări după săptămâni → a fi primul nu aduce nimic; (c) *câștigabilă* = canale mici pe prima pagină CU vizualizări mari, sau eveniment de sub 72 h pe care marii încă nu l-au acoperit. Doar (c) contează ca șansă din căutare; dacă subiectul are numai (a) și (b), spui asta proprietarului înainte de producție;
+   - expresia căutată stă **la începutul titlului**, apare în primele două rânduri ale descrierii, în numele capitolelor și e rostită în primele 30 s (subtitrarea se indexează). Thumbnail-ul poartă partea emoțională;
+   - fără fraze „de efect” care nu conțin niciun termen căutat (greșeala din 6 dec: „Your Coworker Doesn't Exist…”).
+4. 3–5 propuneri cu argumentul fiecăreia (ce expresie căutată conține, în ce categorie a/b/c e). Recomanzi una; pe YouTube pornești Test & Compare.
 
 ## 12. Thumbnail-uri
 
@@ -371,7 +381,7 @@ Modelul e `siphon-ep003` › `episodes/publish/003-youtube.md` + `003-descriptio
 
 - **`episodes/publish/NNN-youtube.md`:**
   - titlul și thumbnail-ul;
-  - playlistul **„Crypto Heists, Investigated | Siphon Files”** (`PLEnuhe2RTLmg`);
+  - playlistul **„Scams & Heists, Investigated | Siphon Files”** (`PLEnuhe2RTLmg`);
   - audiență: nu e pentru copii;
   - paid promotion: No;
   - **Altered or synthetic content / AI use = Yes**;
@@ -429,3 +439,14 @@ După **fiecare** montaj și randare, chatul de episod verifică singur imaginea
 
 ## Regulă de script: „până la data la care a fost făcut acest video” (Proprietarul, 28 nov 2026)
 Unde un fapt e încă în mișcare (anchete fără concluzie, procese, identități nedovedite, sume neconfirmate, cine deține ce), replica o spune explicit: „As of the date this video was made, …” / „As we make this video, …”. Se aplică în finalul „ce nu știm”, la orice persoană numită care neagă și la orice cifră dată de o singură sursă. Descrierea păstrează paragraful STATUS cu luna. În fișa de fapte, aceste locuri se marchează cu ⏱.
+
+## Patru reguli de producție pentru toate episoadele (Proprietarul, 8 dec 2026)
+
+Luate din felul în care lucrează Kurzgesagt (videoul lor despre producție, 2020). Se aplică la fiecare episod nou, de la primul pas, fără excepție.
+
+1. **Timpul merge pe scenariu, nu pe randare.** Imaginea și vocea ne costă aproape nimic, deci timpul câștigat se pune în subiect și text: cercetare completă, apoi cel puțin două rescrieri ale scriptului (a doua citită cu voce tare, pentru ureche) și verificarea fiecărei afirmații pe sursa ei, înainte de voce. Scriptul nu trece la voce în aceeași trecere în care a fost scris prima dată. Graba e permisă la randare, nu la text.
+2. **O metaforă vizuală pe idee, schițată înainte de cod.** Între script și codul scenelor există un pas obligatoriu: `episodes/NNN-visual-plan.md`, cu un rând pe idee (replicile acoperite → imaginea care explică ideea, nu care ilustrează fraza → trecerea spre ideea următoare). „Personaj + etichetă” sau „carton cu textul replicii” nu sunt metafore; se acceptă doar unde ideea chiar e o cifră sau un citat. Codul scenelor începe abia după ce planul e complet.
+3. **Scene inegale, intenționat.** În planul vizual se marchează dinainte 5–10 scene-cheie (deschiderea, vârful, răsturnările, finalul). Ele primesc cea mai multă muncă: animație în mai mulți timpi, detaliu, cameră, sunet propriu. Restul scenelor rămân simple și curate. La verificarea montajului, scenele-cheie se verifică primele și cel mai strict.
+4. **Muzica și efectele se pun la final, pe imaginea terminată.** Cronologia vocii rămâne prima (grafica se sincronizează pe ea), dar intrările și ieșirile muzicii, accentele și efectele sonore se așază după ce montajul e gata, pe momentele importante din imagine (în primul rând scenele-cheie), apoi se reface masterul. Muzica nu se fixează înainte de a vedea montajul.
+
+La predarea previzualizării, în `CLAUDE.md` al episodului se notează: câte rescrieri a avut scriptul, unde e planul vizual și care au fost scenele-cheie.
