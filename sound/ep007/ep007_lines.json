@@ -1,0 +1,392 @@
+[
+ {
+  "id": "t1",
+  "text": "Friday night. December the fourth. Bitcoin is trading near forty-seven thousand five hundred dollars.",
+  "thomas": false
+ },
+ {
+  "id": "t2",
+  "text": "Thirty-five minutes later, it is under forty-two thousand.",
+  "thomas": false
+ },
+ {
+  "id": "t3",
+  "text": "In one hour, more than two billion dollars of bets are closed. Not by the people who made them.",
+  "thomas": false
+ },
+ {
+  "id": "t4",
+  "text": "Almost nobody in that hour chose to sell.",
+  "thomas": false
+ },
+ {
+  "id": "t5",
+  "text": "They were forced.",
+  "thomas": false
+ },
+ {
+  "id": "t6",
+  "text": "By loans. By funds. By machines that sell on their own when a price is crossed.",
+  "thomas": false
+ },
+ {
+  "id": "t7",
+  "text": "This is the story of who was forced to sell Bitcoin this week. And of the people who had told everyone to hold.",
+  "thomas": false
+ },
+ {
+  "id": "i3",
+  "text": "Everything here is as of December the fifth, twenty twenty-six.",
+  "thomas": false
+ },
+ {
+  "id": "a1",
+  "text": "The fear began with a warning. On December the second, America's cyber agencies said AI labs had found something new in cryptography. They did not say what.",
+  "thomas": false
+ },
+ {
+  "id": "a2",
+  "text": "Fear makes people want to sell. But fear alone does not move a price this fast.",
+  "thomas": false
+ },
+ {
+  "id": "a3",
+  "text": "Something else makes them have to.",
+  "thomas": false
+ },
+ {
+  "id": "a4",
+  "text": "On Thursday, December the third, holders sold at a loss on a scale never recorded before. Glassnode counted about four billion dollars in realised losses in a single day.",
+  "thomas": false
+ },
+ {
+  "id": "a5",
+  "text": "The old record was three point two billion, from June twenty twenty-two. And almost all of Thursday's losses came from coins bought in the last two years.",
+  "thomas": false
+ },
+ {
+  "id": "a6",
+  "text": "So who was selling? Start with the machines.",
+  "thomas": false
+ },
+ {
+  "id": "b1",
+  "text": "Most Bitcoin trading isn't Bitcoin. It's bets on Bitcoin. Contracts that let you trade with borrowed money.",
+  "thomas": false
+ },
+ {
+  "id": "b2",
+  "text": "Put down ten thousand dollars, and you can control a hundred thousand.",
+  "thomas": false
+ },
+ {
+  "id": "b3",
+  "text": "But the exchange draws a line under your bet. If the price crosses it, your position is closed for you. No phone call. No second chance. That's a liquidation.",
+  "thomas": false
+ },
+ {
+  "id": "b4",
+  "text": "And when a bet on a rising price is liquidated, the exchange sells.",
+  "thomas": false
+ },
+ {
+  "id": "b5",
+  "text": "So every closed position pushes the price lower. Toward the next line. Where more positions are waiting.",
+  "thomas": false
+ },
+ {
+  "id": "b6",
+  "text": "On Friday afternoon, as Bitcoin fell through fifty thousand, about a billion dollars of positions were closed in roughly five minutes.",
+  "thomas": false
+ },
+ {
+  "id": "b7",
+  "text": "Then came the night. Between forty-seven thousand and forty-two thousand dollars, the lines were packed close together.",
+  "thomas": false
+ },
+ {
+  "id": "b8",
+  "text": "In a single hour, two point three six billion dollars of bets were liquidated. Four hundred and forty-eight thousand traders.",
+  "thomas": false
+ },
+ {
+  "id": "b9",
+  "text": "The largest single order was a fifty-two million dollar bet on Binance. Closed at forty-three thousand, one hundred and sixty-two dollars.",
+  "thomas": false
+ },
+ {
+  "id": "b10",
+  "text": "On Hyperliquid, a trading venue that runs on its own blockchain, fifty-three thousand wallets were liquidated in two days.",
+  "thomas": false
+ },
+ {
+  "id": "b11",
+  "text": "Across those two days, one data firm counted more than seven billion dollars. Over eight hundred thousand positions.",
+  "thomas": false
+ },
+ {
+  "id": "b12",
+  "text": "None of those sales was a decision. Each one was a line being crossed.",
+  "thomas": false
+ },
+ {
+  "id": "c1",
+  "text": "The machines were the fast sellers. The slower ones were companies. And the people who lent them money.",
+  "thomas": false
+ },
+ {
+  "id": "c2",
+  "text": "At the end of November, Trump Media borrowed four hundred and fifty million dollars against its Bitcoin. Two hundred and fifty million from Coinbase. Two hundred million from Blockchain dot com.",
+  "thomas": false
+ },
+ {
+  "id": "c3",
+  "text": "Bitcoin was trading near sixty thousand dollars.",
+  "thomas": false
+ },
+ {
+  "id": "c4",
+  "text": "The Blockchain dot com loan started at seventy-four percent. Seventy-four cents of debt for every dollar of Bitcoin behind it.",
+  "thomas": false
+ },
+ {
+  "id": "c5",
+  "text": "The company's filing sets out what happens next. If a margin call comes, it has twelve hours to bring that ratio back to seventy-four percent.",
+  "thomas": false
+ },
+ {
+  "id": "c6",
+  "text": "And at eighty-seven percent, the lender can sell the Bitcoin.",
+  "thomas": false
+ },
+ {
+  "id": "c7",
+  "text": "On Friday evening, Reuters reported, citing one source, that the margin call had come. Twenty-five million dollars.",
+  "thomas": false
+ },
+ {
+  "id": "c8",
+  "text": "The company sent the money.",
+  "thomas": false
+ },
+ {
+  "id": "c9",
+  "text": "On the blockchain, wallets linked to Trump Media moved five hundred and seventy-five bitcoin. A hundred and fifty went to Binance.",
+  "thomas": false
+ },
+ {
+  "id": "c10",
+  "text": "Moving coins is not selling them. Nothing on the record shows a sale.",
+  "thomas": false
+ },
+ {
+  "id": "c11",
+  "text": "But the loan was five days old when the first call came.",
+  "thomas": false
+ },
+ {
+  "id": "c12",
+  "text": "Strategy, Michael Saylor's company, holds eight hundred and fifty-two thousand five hundred bitcoin. It paid about sixty-four billion dollars for them.",
+  "thomas": false
+ },
+ {
+  "id": "c13",
+  "text": "On paper, it is now more than twenty-five billion dollars down.",
+  "thomas": false
+ },
+ {
+  "id": "c14",
+  "text": "Nothing forces it to sell. But this year, it has already sold about four hundred and thirty million dollars of Bitcoin, to pay dividends and buy back its own shares.",
+  "thomas": false
+ },
+ {
+  "id": "c15",
+  "text": "In Tokyo, on December the fourth, Metaplanet rewrote its rules. It may now sell about fifteen percent of its Bitcoin, in stages. And it dropped its goal of a hundred thousand coins by the end of the year.",
+  "thomas": false
+ },
+ {
+  "id": "c16",
+  "text": "One lender, Maple Finance, told CoinDesk that margin calls were going out right then. To borrowers across the industry.",
+  "thomas": false
+ },
+ {
+  "id": "d1",
+  "text": "The third seller needed no margin call. Only its clients.",
+  "thomas": false
+ },
+ {
+  "id": "d2",
+  "text": "When investors pull money out of a spot Bitcoin fund, the fund has to sell Bitcoin to pay them.",
+  "thomas": false
+ },
+ {
+  "id": "d3",
+  "text": "On Thursday, America's spot Bitcoin funds lost seven hundred and fifteen million dollars. The most in a single day since May.",
+  "thomas": false
+ },
+ {
+  "id": "d4",
+  "text": "On Friday, another five hundred and thirty-five million. Almost all of it from one fund. BlackRock's.",
+  "thomas": false
+ },
+ {
+  "id": "d5",
+  "text": "That day, on-chain trackers saw BlackRock move eight thousand and fifty-seven bitcoin to Coinbase Prime. About four hundred and eighteen million dollars.",
+  "thomas": false
+ },
+ {
+  "id": "d6",
+  "text": "A transfer like that is how a fund usually sells. But the transfer alone doesn't prove it.",
+  "thomas": false
+ },
+ {
+  "id": "d7",
+  "text": "Standard Chartered cut its year-end target for Bitcoin. From a hundred thousand dollars, to sixty thousand.",
+  "thomas": false
+ },
+ {
+  "id": "e1",
+  "text": "And then there were the people with no lender and no clients. Just a price on a screen.",
+  "thomas": false
+ },
+ {
+  "id": "e2",
+  "text": "One wallet bought five hundred and two bitcoin near the bottom of twenty twenty-two. At about fifteen thousand four hundred dollars each.",
+  "thomas": false
+ },
+ {
+  "id": "e3",
+  "text": "At one point, it was sitting on a gain of about fifty-five million dollars.",
+  "thomas": false
+ },
+ {
+  "id": "e4",
+  "text": "On Friday, with Bitcoin near forty thousand, it sent every coin to Binance.",
+  "thomas": false
+ },
+ {
+  "id": "e5",
+  "text": "It bought one bottom. And let go near the next.",
+  "thomas": false
+ },
+ {
+  "id": "e6",
+  "text": "Every seller so far had a reason they couldn't control. Except one group. The people who tell everyone else what to do.",
+  "thomas": false
+ },
+ {
+  "id": "f1",
+  "text": "For months, some of the biggest voices in crypto had said the same thing. Hold.",
+  "thomas": false
+ },
+ {
+  "id": "f2",
+  "text": "Willy Woo is one of the best-known on-chain analysts. On September the sixteenth, with Bitcoin near seventy-five thousand, he wrote that the bottom was in. With ninety percent probability.",
+  "thomas": false
+ },
+ {
+  "id": "f3",
+  "text": "On December the fifth, the investor Marc van der Chijs wrote that Woo had sent an update to his subscribers. That he had sold eighty percent of his Bitcoin. Because of what AI is about to do to the world.",
+  "thomas": false
+ },
+ {
+  "id": "f4",
+  "text": "As of the date this video was made, Woo has not confirmed that sale publicly.",
+  "thomas": false
+ },
+ {
+  "id": "f5",
+  "text": "Ki Young Ju runs CryptoQuant. On December the fourth, he wrote that some people had bought Bitcoin on his bull market calls, and were now underwater. And he apologised.",
+  "thomas": false
+ },
+ {
+  "id": "f6",
+  "text": "In the same post, he wrote that the bull market was not cancelled. Only delayed.",
+  "thomas": false
+ },
+ {
+  "id": "f7",
+  "text": "Then there is the investor known as British Hodl. On December the first, he wrote that he had moved all of his Bitcoin out of his own wallets, and into two of the big funds. He called it a relief.",
+  "thomas": false
+ },
+ {
+  "id": "f8",
+  "text": "Two days later, on the morning of the crash, he wrote that he had sold roughly zero percent of his Bitcoin.",
+  "thomas": false
+ },
+ {
+  "id": "f9",
+  "text": "That evening, he posted a video. Its title: Sold my Bitcoin.",
+  "thomas": false
+ },
+ {
+  "id": "f10",
+  "text": "Many people read only the title. But his own posts tell a different story. A change of who holds his coins. Not a way out of Bitcoin.",
+  "thomas": false
+ },
+ {
+  "id": "f11",
+  "text": "Thomas Kralow trades in front of a large audience. On Friday, he posted that Bitcoin would get him divorced. And that he was adding one point six million dollars to his trade.",
+  "thomas": false
+ },
+ {
+  "id": "f12",
+  "text": "Hours later, a clip spread that appeared to show a six point six million dollar position of his being liquidated. It was viewed more than three hundred thousand times.",
+  "thomas": false
+ },
+ {
+  "id": "f13",
+  "text": "Others claimed it was a demo account, or a platform of his own. As of the date this video was made, neither claim has been shown, either way.",
+  "thomas": false
+ },
+ {
+  "id": "f14",
+  "text": "And Ran Neuner, the founder of Crypto Banter, had been betting on the fall. On December the fifth, he wrote: shorts closed at forty-three thousand five hundred. Now long.",
+  "thomas": false
+ },
+ {
+  "id": "g1",
+  "text": "So who sold Bitcoin this week?",
+  "thomas": false
+ },
+ {
+  "id": "g2",
+  "text": "Machines that close a bet when a line is crossed. Lenders with a twelve-hour clock. Funds paying back their clients. And people who bought in the last two years.",
+  "thomas": false
+ },
+ {
+  "id": "g3",
+  "text": "Some of the loudest voices had told them all to hold. One of them apologised. One was misread. One had been betting against them.",
+  "thomas": false
+ },
+ {
+  "id": "g4",
+  "text": "And while they sold, someone was buying. CryptoQuant counted more than a hundred and twenty thousand bitcoin added by the largest wallets, between the end of September and late November.",
+  "thomas": false
+ },
+ {
+  "id": "g5",
+  "text": "Other data shows some large holders selling. The numbers don't agree. As of the date this video was made, nobody knows who is right.",
+  "thomas": false
+ },
+ {
+  "id": "g6",
+  "text": "Every price below this one has its own loans, and its own lines. The lower it goes, the more of them it reaches.",
+  "thomas": false
+ },
+ {
+  "id": "g7",
+  "text": "Friday night. Thirty-five minutes. Almost nobody chose to sell.",
+  "thomas": false
+ },
+ {
+  "id": "g8",
+  "text": "The question now is who will be forced next.",
+  "thomas": false
+ },
+ {
+  "id": "g9",
+  "text": "This is Siphon Files.",
+  "thomas": false
+ }
+]

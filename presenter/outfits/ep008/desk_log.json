@@ -1,0 +1,8 @@
+{
+  "portrait": "presenter/outfits/ep008/portrait_olive_crew_tee_896x1152.png",
+  "plate": "presenter/set_candidates/plate_20251120.png",
+  "seed": 11,
+  "steps": 40,
+  "prompt": "Place the man from image 1 into the office from image 2. He sits in the chair behind the desk, upper body visible from the waist up, positioned slightly left of centre, facing the camera and looking straight into the lens with a calm, composed expression. Both forearms rest on the desk and his hands lie still and relaxed on the desk surface, near the case folder, fingers natural. On the desk, objects from this case (stolen keys and an unbroken lock): a closed manila case folder under his hands, a heavy closed brass padlock lying on its side to his left, an old iron key ring with three keys beside it, and a small brass combination dial from a safe. All surfaces are plain and unbranded, every printed character too small and blurred to read. Keep the warm brass desk lamp on the right exactly where it is. Keep his face, hair, short stubble and his clothing exactly as in image 1: He wears only a plain dark olive-green crew-neck sweater over a plain white T-shirt whose collar shows at the neck, completely unadorned smooth knit. Soft even frontal light on his face, warm amber lamp light on the desk, background softly out of focus. Photorealistic, 16:9.",
+  "seconds": 98.8
+}

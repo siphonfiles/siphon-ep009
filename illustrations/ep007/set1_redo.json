@@ -1,0 +1,35 @@
+{
+ "style": " Cinematic 3D render for a premium investigative documentary, stylized realism with clean matte materials, low-key lighting with deep graphite and near-black shadows, a single hazard-yellow key light as the only strong accent, falling on the main subject only, soft volumetric haze, shallow depth of field, 35mm lens, clearly separated foreground, midground and background layers, tense restrained mood, fine film grain. No text, no letters, no numbers, no logos, no brand marks, no flags, no faces.",
+ "images": [
+  {
+   "id": "t1_clock_night_desk_v2",
+   "seed": 7200,
+   "prompt": "A dark empty home office at night, nobody in the room, a large round wall clock above a desk, a plain unbranded laptop open on the desk glowing, an untouched cup of coffee, an empty chair pushed back, rain on the window."
+  },
+  {
+   "id": "a4_receipts_floor_v2",
+   "seed": 7201,
+   "prompt": "Hundreds of paper receipts and torn tickets scattered across a dark trading floor carpet, rows of empty office chairs, nobody in the room, one hanging lamp on."
+  },
+  {
+   "id": "c15_tokyo_window_v2",
+   "seed": 7202,
+   "prompt": "A dark empty office high above a rainy night city in Asia, nobody in the room, an empty desk and chair in silhouette against the window, blurred neon reflections on the wet glass."
+  },
+  {
+   "id": "e4_open_door_light_v2",
+   "seed": 7203,
+   "prompt": "A dark apartment hallway with nobody in it, the front door wide open onto a bright empty corridor, a set of keys lying on the floor in the light."
+  },
+  {
+   "id": "t6_hydraulic_press_v2",
+   "seed": 7204,
+   "prompt": "A heavy industrial hydraulic press with plain unmarked grey steel, slowly closing on a single gold coin lying on a steel plate, a hazard-yellow warning lamp glowing on the machine, dark factory, no labels or signs."
+  },
+  {
+   "id": "d2_bank_queue_v2",
+   "seed": 7205,
+   "prompt": "A long empty queue of retractable barrier ropes in a dark marble bank hall at night, nobody in the hall, a single teller window lit at the far end."
+  }
+ ]
+}

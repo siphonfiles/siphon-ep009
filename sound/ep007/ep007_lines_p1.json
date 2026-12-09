@@ -1,0 +1,132 @@
+[
+ {
+  "id": "t1",
+  "text": "Friday night. December the fourth. Bitcoin is trading near forty-seven thousand five hundred dollars.",
+  "thomas": false
+ },
+ {
+  "id": "t2",
+  "text": "Thirty-five minutes later, it is under forty-two thousand.",
+  "thomas": false
+ },
+ {
+  "id": "t3",
+  "text": "In one hour, more than two billion dollars of bets are closed. Not by the people who made them.",
+  "thomas": false
+ },
+ {
+  "id": "t4",
+  "text": "Almost nobody in that hour chose to sell.",
+  "thomas": false
+ },
+ {
+  "id": "t5",
+  "text": "They were forced.",
+  "thomas": false
+ },
+ {
+  "id": "t6",
+  "text": "By loans. By funds. By machines that sell on their own when a price is crossed.",
+  "thomas": false
+ },
+ {
+  "id": "t7",
+  "text": "This is the story of who was forced to sell Bitcoin this week. And of the people who had told everyone to hold.",
+  "thomas": false
+ },
+ {
+  "id": "i3",
+  "text": "Everything here is as of December the fifth, twenty twenty-six.",
+  "thomas": false
+ },
+ {
+  "id": "a1",
+  "text": "The fear began with a warning. On December the second, America's cyber agencies said AI labs had found something new in cryptography. They did not say what.",
+  "thomas": false
+ },
+ {
+  "id": "a2",
+  "text": "Fear makes people want to sell. But fear alone does not move a price this fast.",
+  "thomas": false
+ },
+ {
+  "id": "a3",
+  "text": "Something else makes them have to.",
+  "thomas": false
+ },
+ {
+  "id": "a4",
+  "text": "On Thursday, December the third, holders sold at a loss on a scale never recorded before. Glassnode counted about four billion dollars in realised losses in a single day.",
+  "thomas": false
+ },
+ {
+  "id": "a5",
+  "text": "The old record was three point two billion, from June twenty twenty-two. And almost all of Thursday's losses came from coins bought in the last two years.",
+  "thomas": false
+ },
+ {
+  "id": "a6",
+  "text": "So who was selling? Start with the machines.",
+  "thomas": false
+ },
+ {
+  "id": "b1",
+  "text": "Most Bitcoin trading isn't Bitcoin. It's bets on Bitcoin. Contracts that let you trade with borrowed money.",
+  "thomas": false
+ },
+ {
+  "id": "b2",
+  "text": "Put down ten thousand dollars, and you can control a hundred thousand.",
+  "thomas": false
+ },
+ {
+  "id": "b3",
+  "text": "But the exchange draws a line under your bet. If the price crosses it, your position is closed for you. No phone call. No second chance. That's a liquidation.",
+  "thomas": false
+ },
+ {
+  "id": "b4",
+  "text": "And when a bet on a rising price is liquidated, the exchange sells.",
+  "thomas": false
+ },
+ {
+  "id": "b5",
+  "text": "So every closed position pushes the price lower. Toward the next line. Where more positions are waiting.",
+  "thomas": false
+ },
+ {
+  "id": "b6",
+  "text": "On Friday afternoon, as Bitcoin fell through fifty thousand, about a billion dollars of positions were closed in roughly five minutes.",
+  "thomas": false
+ },
+ {
+  "id": "b7",
+  "text": "Then came the night. Between forty-seven and forty-two thousand dollars, the lines were packed close together.",
+  "thomas": false
+ },
+ {
+  "id": "b8",
+  "text": "In a single hour, two point three six billion dollars of bets were liquidated. Four hundred and forty-eight thousand traders.",
+  "thomas": false
+ },
+ {
+  "id": "b9",
+  "text": "The largest single order was a fifty-two million dollar bet on Binance. Closed at forty-three thousand, one hundred and sixty-two dollars.",
+  "thomas": false
+ },
+ {
+  "id": "b10",
+  "text": "On Hyperliquid, a trading venue that runs on its own blockchain, fifty-three thousand wallets were liquidated in two days.",
+  "thomas": false
+ },
+ {
+  "id": "b11",
+  "text": "Across those two days, one data firm counted more than seven billion dollars. Over eight hundred thousand positions.",
+  "thomas": false
+ },
+ {
+  "id": "b12",
+  "text": "None of those sales was a decision. Each one was a line being crossed.",
+  "thomas": false
+ }
+]

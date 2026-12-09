@@ -1,0 +1,130 @@
+{
+ "style": " Cinematic 3D render for a premium investigative documentary, stylized realism with clean matte materials, low-key lighting with deep graphite and near-black shadows, a single hazard-yellow key light as the only strong accent, falling on the main subject only, soft volumetric haze, shallow depth of field, 35mm lens, clearly separated foreground, midground and background layers, tense restrained mood, fine film grain. No text, no letters, no numbers, no logos, no brand marks, no flags, no faces.",
+ "images": [
+  {
+   "id": "t1_clock_night_desk",
+   "seed": 7100,
+   "prompt": "A dark home office at night, a large wall clock above a desk, a single laptop open on the desk glowing, an untouched cup of coffee, rain on the window behind."
+  },
+  {
+   "id": "t3_dominoes_falling",
+   "seed": 7101,
+   "prompt": "A long line of tall black dominoes on a polished dark floor, the first ones already toppling in a chain, hazard-yellow light raking along the line, motion frozen mid-fall."
+  },
+  {
+   "id": "t6_hydraulic_press",
+   "seed": 7102,
+   "prompt": "A heavy industrial hydraulic press slowly closing on a single gold coin on a steel plate, hazard-yellow warning light on the machine, dark factory."
+  },
+  {
+   "id": "a1_server_warning",
+   "seed": 7103,
+   "prompt": "A long dark corridor of server racks, one rack in the middle lit by a pulsing hazard-yellow warning beacon, haze in the air."
+  },
+  {
+   "id": "a4_receipts_floor",
+   "seed": 7104,
+   "prompt": "Hundreds of paper receipts and torn tickets scattered across a dark trading floor carpet, empty office chairs, one desk lamp on."
+  },
+  {
+   "id": "b1_borrowed_ladder",
+   "seed": 7105,
+   "prompt": "A tall thin aluminium ladder standing on a small wobbling wooden crate, reaching up into darkness, one hazard-yellow spotlight from above."
+  },
+  {
+   "id": "b3_tripwire",
+   "seed": 7106,
+   "prompt": "A taut thin wire stretched low across a dark concrete corridor, a hazard-yellow light catching the wire, nothing else in the corridor."
+  },
+  {
+   "id": "b5_rope_cut",
+   "seed": 7107,
+   "prompt": "Close-up of a thick rope fraying and snapping under strain, fibres flying, against a black background, hazard-yellow rim light."
+  },
+  {
+   "id": "b7_stairs_down",
+   "seed": 7108,
+   "prompt": "A steep spiral staircase descending into darkness seen from above, each step lit faintly, hazard-yellow light at the very top."
+  },
+  {
+   "id": "b10_wallet_grid",
+   "seed": 7109,
+   "prompt": "An endless grid of identical small black safety deposit boxes on a wall, dozens of them open and empty, a few lit by hazard-yellow light."
+  },
+  {
+   "id": "c1_boardroom_night",
+   "seed": 7110,
+   "prompt": "An empty corporate boardroom at night, long glossy table, leather chairs, city lights through floor-to-ceiling windows, one chair pulled back."
+  },
+  {
+   "id": "c2_vault_chain",
+   "seed": 7111,
+   "prompt": "A small steel safe chained with a heavy chain and padlock to a large bank vault door, dark room, hazard-yellow key light on the chain."
+  },
+  {
+   "id": "c5_hourglass",
+   "seed": 7112,
+   "prompt": "A tall antique hourglass on a dark wooden desk, sand running fast, a fountain pen and a folded contract beside it, desk lamp light."
+  },
+  {
+   "id": "c6_tow_truck",
+   "seed": 7113,
+   "prompt": "A tow truck hook hanging over an empty dark parking space at night, wet asphalt, hazard-yellow rotating beacon on top of the truck."
+  },
+  {
+   "id": "c9_armored_van",
+   "seed": 7114,
+   "prompt": "An armoured cash van parked in a dark loading bay at night, rear doors open, empty interior, hazard-yellow light from the bay."
+  },
+  {
+   "id": "c12_mountain_coins",
+   "seed": 7115,
+   "prompt": "A huge dark mountain of stacked metal coins inside an industrial warehouse, a tiny figure seen from behind at the base looking up, hazard-yellow light from a high window."
+  },
+  {
+   "id": "c15_tokyo_window",
+   "seed": 7116,
+   "prompt": "A dark office window high above a rainy night city in Asia, neon reflections blurred on the glass, an empty desk in silhouette."
+  },
+  {
+   "id": "d2_bank_queue",
+   "seed": 7117,
+   "prompt": "A long empty queue of retractable barrier ropes in a dark marble bank hall at night, one teller window lit."
+  },
+  {
+   "id": "d5_conveyor",
+   "seed": 7118,
+   "prompt": "A dark conveyor belt carrying identical sealed metal crates toward a bright opening in a wall, hazard-yellow light at the opening."
+  },
+  {
+   "id": "e2_old_photo_box",
+   "seed": 7119,
+   "prompt": "A small wooden box on a kitchen table at night holding an old paper wallet and a hardware wallet, a single lamp, rain on the window."
+  },
+  {
+   "id": "e4_open_door_light",
+   "seed": 7120,
+   "prompt": "A dark apartment hallway, the front door wide open onto a bright corridor, a set of keys left on the floor."
+  },
+  {
+   "id": "f1_empty_stage",
+   "seed": 7121,
+   "prompt": "An empty conference stage with a single microphone stand under a hazard-yellow spotlight, rows of empty seats in darkness."
+  },
+  {
+   "id": "f6_megaphone_floor",
+   "seed": 7122,
+   "prompt": "A megaphone lying on its side on a wet dark street at night, hazard-yellow streetlight above, puddles reflecting it."
+  },
+  {
+   "id": "g4_buyer_silhouette",
+   "seed": 7123,
+   "prompt": "A silhouette of a person seen from behind standing at a large window at dawn over a quiet city, hands in pockets, calm."
+  },
+  {
+   "id": "g6_cliff_markers",
+   "seed": 7124,
+   "prompt": "A dark cliff edge at night with a line of small yellow survey markers placed lower and lower down the rock face, fog below."
+  }
+ ]
+}

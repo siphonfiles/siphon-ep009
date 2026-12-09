@@ -1,0 +1,23 @@
+[
+  {
+    "outfit": "olive_crew_tee",
+    "prompt_sentence": "He wears only a plain dark olive-green crew-neck sweater over a plain white T-shirt whose collar shows at the neck, completely unadorned smooth knit.",
+    "seed": 596067,
+    "seconds": 10.3,
+    "file": "presenter/outfits/ep008/portrait_olive_crew_tee_896x1152.png"
+  },
+  {
+    "outfit": "olive_overshirt",
+    "prompt_sentence": "He wears only a plain dark olive-green cotton overshirt with the collar open over a plain charcoal T-shirt, completely unadorned smooth fabric.",
+    "seed": 596067,
+    "seconds": 6.2,
+    "file": "presenter/outfits/ep008/portrait_olive_overshirt_896x1152.png"
+  },
+  {
+    "outfit": "brown_cord_jacket",
+    "prompt_sentence": "He wears only a plain dark brown corduroy jacket over a plain black crew-neck T-shirt, completely unadorned fabric.",
+    "seed": 596067,
+    "seconds": 6.0,
+    "file": "presenter/outfits/ep008/portrait_brown_cord_jacket_896x1152.png"
+  }
+]
