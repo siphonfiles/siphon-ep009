@@ -884,7 +884,16 @@ def statement_v(ctx, t, d, line, color=INK, v=0):
         up = line.upper()
         parts = [p_.strip() + ("." if not p_.strip().endswith((".", "?", "!")) else "")
                  for p_ in up.split(". ")] if len(up) > 48 else [up]
-        sz = min(_fit(ctx, p_, MONO, 40, W - 300 - len(p_) * 10, lo=24) for p_ in parts)
+        split = []
+        for p_ in parts:      # keep it legible on a phone: long parts go on two balanced lines
+            if len(p_) > 30:
+                mid = len(p_) // 2
+                cut = min((i for i, ch in enumerate(p_) if ch == " "), key=lambda i: abs(i - mid))
+                split += [p_[:cut], p_[cut + 1:]]
+            else:
+                split.append(p_)
+        parts = split
+        sz = min(_fit(ctx, p_, MONO, 52, W - 300 - len(p_) * 10, lo=30) for p_ in parts)
         y0 = H / 2 - (len(parts) - 1) * sz * 0.9
         for i, p_ in enumerate(parts):
             _mono(ctx, p_, W / 2, y0 + i * sz * 1.8, a, color, sz, "center", 10)
