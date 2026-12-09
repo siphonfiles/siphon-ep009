@@ -27,3 +27,29 @@ Metodă: `PIPELINE-episod-nou.md`, pasul 1. Cerere măsurată pe YouTube din Chr
 **Ep. 009 = Malone Lam: cum au furat 4.100 BTC prin telefon și cum s-a terminat.** Rezervă: centrele de scam (cazul Scammer Payback / IRS, $65M, sentințe dec 2026).
 
 Psihologia publicului: auto-protecție (apelul „de la Google” poate veni oricui) + satisfacția că petrecerea s-a terminat. Fără sfat de investiții; Lam e „pleaded guilty”, ceilalți inculpați „charged/alleged” până la condamnare.
+
+
+---
+
+# Turul 2 (9 dec 2026, 20:55) — cu criteriul de interes recent
+
+Metodă nouă: căutări YouTube filtrate pe „luna asta” („scam documentary”, „stole million”, „fraud arrested”) → ce prinde ACUM; apoi verificarea cazului.
+
+| Caz | Videouri recente (vizualizări, vechime) | Verdict |
+|---|---|---|
+| **Uncle Nearest — Fawn și Keith Weaver** (whiskey, inculpați SDNY 7 dec 2026, presupusă fraudă de >$250M față de investitori și creditori; CFO-ul a pledat vinovat) | Black Conservative Perspective 285k (19 h) · Roland S. Martin 236k (1 zi) · Backstory Scribbles 204k (1 zi, canal mic de explicații) · FOX 4 161k · Rivah TV 118k · ABC 104k · ImNotALawyerBut 77k · CBS Texas 66k · KEMPIRE 38k | **DA**: 3 videouri > 200k în 1–2 zile, de la canale diferite; val în creștere; canale mici pe prima pagină la „uncle nearest” |
+| Rita Crundwell ($53,7M, Dixon) | Cold Brew Files 940k (2 zile), restul 0,1–12k | nu: interesul e al unui singur canal, nu al cazului |
+| Inelul de scam de $28M (Jim Browning / Trilogy Media) | 616k, 219k | nu: e investigația lor, nu avem material propriu |
+| Minnesota / „Ilhan Omar case” | 182k | nu: politic, evităm |
+| Malone Lam | stins (vezi turul 1) | rezervă la sentință |
+
+Citire 1 (9 dec, 20:58) pentru viteză; citirea 2 la reluarea lucrului.
+
+## Decizie: ep. 009 = Uncle Nearest
+
+- **Omul:** Fawn Weaver, celebrată de Forbes ca una dintre cele mai bogate femei self-made; brandul construit pe povestea lui Nathan „Nearest” Green, primul master distiller afro-american documentat, care l-a învățat pe Jack Daniel.
+- **Imaginea mică de început:** o sticlă de whiskey și o cifră din raport: ~$77M venituri raportate în 2023 vs. cifra internă de vânzări (din rechizitoriu).
+- **Mecanismul de explicat vizual:** „open orders” (comenzi care nu erau angajamente de cumpărare) recunoscute ca venit, după acuzare.
+- **Legal:** Fawn și Keith Weaver = „charged / alleged”, prezumție de nevinovăție; CFO-ul (Senzaki) a pledat vinovat (de verificat formularea exactă). Fără judecăți despre rasă sau politică; doar documentele.
+- **Viteza:** valul are 2 zile; episodul trebuie să iasă în ~3–4 zile. **Fără Thomas** (cota HF de mâine e pentru ep. 008; ca la ep. 007/010, doar voce), ilustrații Z-Image puține + grafică din cod.
+- **Căutare:** „uncle nearest”, „fawn weaver”, „uncle nearest fraud” — prima pagină are și canale mici cu 38–204k → câștigabil dacă ieșim repede.
