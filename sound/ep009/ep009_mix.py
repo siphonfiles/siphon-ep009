@@ -18,7 +18,10 @@ FADE = ("music", "fade:4.0", -2.8)
 P = []
 # TEASER
 P += [("level", "teaser"), ("music", "full"), ("pause", 1.2)]
-P += V("t1", .6) + V("t2", .5) + H("t3", .9)
+# t3: the take repeated "at all" after the line; the repeat is cut (fix4) and the same length is kept as silence,
+# so the timeline and the picture do not move (T3_PAD = old duration - new duration, measured on the mix).
+T3_PAD = float(os.environ.get("T3_PAD", "0"))
+P += V("t1", .6) + V("t2", .5) + [("voice", "t3"), ("pause", T3_PAD), ("hit",), ("pause", .9)]
 P += V("t4", .5) + H("t5", .8) + V("t6", .7) + [("voice", "t7"), ("pause", .25), ("hit",), ("music", "fade")]
 P += [("pause", 1.0)] + V("t8", .4) + [("pause", 0.6), ("drop",), ("card", 3.6)]          # title
 P += V("m1", .8) + V("i1", .4) + [("voice", "i2"), ("hit",), ("pause", SECTION)]

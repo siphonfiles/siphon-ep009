@@ -1,0 +1,41 @@
+name: remux audio (replace the sound of an existing render)
+on:
+  workflow_dispatch:
+    inputs:
+      src_tag:
+        description: release with the picture (e.g. ep009-render-8)
+        required: true
+      new_tag:
+        description: new release tag (e.g. ep009-render-9)
+        required: true
+permissions:
+  contents: write
+jobs:
+  remux:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    env:
+      GH_TOKEN: ${{ github.token }}
+    steps:
+      - uses: actions/checkout@v5
+      - run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg > /dev/null
+      - name: Fetch picture and new audio
+        run: |
+          mkdir -p src out
+          gh release download "${{ inputs.src_tag }}" --repo "$GITHUB_REPOSITORY" --dir src
+          git fetch --depth 1 origin renders
+          git show FETCH_HEAD:audio/ep009_audio.m4a > audio.m4a
+          ls -la src
+      - name: Remux (video copied, audio replaced)
+        run: |
+          for f in src/*.mp4; do
+            ffmpeg -v error -y -i "$f" -i audio.m4a -map 0:v:0 -map 1:a:0 -c:v copy -c:a copy -shortest -movflags +faststart "out/$(basename "$f")"
+            ffprobe -v error -show_entries format=duration -of csv=p=0 "out/$(basename "$f")"
+          done
+          ffmpeg -hide_banner -i out/siphon_files_ep009_scale2.mp4 -af ebur128=peak=true -f null - 2>&1 | grep -E 'I:|Peak:' | tail -2
+          cp src/*.jpg src/*.srt src/*.txt src/*.md out/ 2>/dev/null || true
+      - name: Publish
+        run: |
+          gh release create "${{ inputs.new_tag }}" --repo "$GITHUB_REPOSITORY" --title "${{ inputs.new_tag }}" --prerelease \
+            --notes "Same picture as ${{ inputs.src_tag }}, audio replaced with renders:audio/ep009_audio.m4a (run ${{ github.run_number }})"
+          gh release upload "${{ inputs.new_tag }}" out/* --repo "$GITHUB_REPOSITORY" --clobber
