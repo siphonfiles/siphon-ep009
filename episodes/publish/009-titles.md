@@ -8,7 +8,7 @@ EN: The Uncle Nearest Fraud Case: A $1.1B Whiskey Empire Built on Paper
 | Limba | Titlu |
 |---|---|
 | ro | Cazul de fraudă Uncle Nearest: un imperiu de whisky de 1,1 miliarde $ construit pe hârtie |
-| es | El caso de fraude de Uncle Nearest: un imperio de whisky de 1.100 millones de $ construido sobre papel |
+| es | El caso de fraude de Uncle Nearest: un imperio de whisky de 1.100 M$ construido sobre papel |
 | pt-BR | O caso de fraude da Uncle Nearest: um império de uísque de US$ 1,1 bilhão construído no papel |
 | de | Der Betrugsfall Uncle Nearest: ein 1,1-Milliarden-$-Whiskey-Imperium auf dem Papier |
 | fr | L'affaire de fraude Uncle Nearest : un empire du whiskey à 1,1 milliard $ bâti sur le papier |
